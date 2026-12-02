@@ -70,9 +70,9 @@ button[disabled]{opacity:.4;cursor:default}
 .project-media:hover img{transform:scale(1.025)}
 .project-media .media-open{position:absolute;bottom:12px;right:12px;border:1px solid #7a837c70;background:#161e1be8;border-radius:50%;width:32px;height:32px;color:#f4f3eb;text-align:center;line-height:29px;font-size:18px}
 .project-media .film-label{position:absolute;top:12px;left:12px;background:#111915e8;color:#e0ebd2;font:8px Mono;letter-spacing:.08em;padding:5px 8px;border:1px solid #7a837c50}
-.project-card[data-category=tools] .project-media{background:#ddd9d0}
-.project-card[data-category=android] .project-media{height:500px;aspect-ratio:auto;background:#d9dcd4;padding:28px}
-.project-card[data-category=concept] .project-media{background:#e3dfd6}
+.project-card[data-category=tools] .project-media img,.project-card[data-category=android] .project-media img,.project-card[data-category=concept] .project-media img{filter:drop-shadow(0 14px 28px #0000008c)}
+.project-card[data-category=android] .project-media{height:500px;aspect-ratio:auto;padding:28px}
+.project-card[data-category=android] .project-media img{width:auto;max-width:100%;margin-inline:auto;border-radius:14px}
 .project-title-row{display:flex;justify-content:space-between;align-items:baseline;margin-top:19px;gap:15px}
 .project-title-row h4{margin:0;font-size:21px;font-weight:400;letter-spacing:-.04em}
 .project-title-row h4 button{padding:0;text-align:left;font:inherit}
