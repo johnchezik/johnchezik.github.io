@@ -13,6 +13,8 @@
   } catch (_) { return; }
   const dialog = $('#project-dialog');
   const film = $('.screen-film');
+  // Phones get the 720-wide film copies; nothing has loaded yet (preload is none).
+  if (matchMedia('(max-width: 800px)').matches) $$('video[data-src-mobile]').forEach(video => { video.src = video.dataset.srcMobile; });
   const motionControl = $('#motion-control');
   const cards = $$('.project-card');
   const groups = $$('.project-group');
