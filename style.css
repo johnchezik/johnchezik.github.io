@@ -1,0 +1,205 @@
+:root{--c0:#fff;--c1:#0c0e13;--c2:#5a626f;--c3:#e4e7ec;--c4:#f2f4f7;--c5:#0a5ad6;--c6:#d6e8ff;--c7:#dbe4ff;--c8:#e7e0ff;--c9:#c6d0de;--c10:#333b48;--c11:#06264d;--c12:rgb(10 20 40/.1);--c13:#3a4352;--c14:#4a4370;}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--c0:#090b0f;--c1:#f2f4f8;--c2:#9aa4b3;--c3:#232a35;--c4:#12161d;--c5:#7db4ff;--c6:#0f2748;--c7:#101f4e;--c8:#1f1550;--c9:#0c0f17;--c10:#c3cbd8;--c11:#fff;--c12:rgb(255 255 255/.09);--c13:#b9c2d0;--c14:#b8aee6;}}
+:root[data-theme=dark]{--c0:#090b0f;--c1:#f2f4f8;--c2:#9aa4b3;--c3:#232a35;--c4:#12161d;--c5:#7db4ff;--c6:#0f2748;--c7:#101f4e;--c8:#1f1550;--c9:#0c0f17;--c10:#c3cbd8;--c11:#fff;--c12:rgb(255 255 255/.09);--c13:#b9c2d0;--c14:#b8aee6;}
+@font-face{font-family:"Mona Sans";src:url(/assets/fonts/mona-sans.woff2) format("woff2");font-weight:200 900;font-stretch:75% 125%;font-display:swap}
+/* VOICE occasion: a maker's site that is calm and well made
+   IDEA words over a photographed set; the pictures sit behind, the column stays narrow
+   PICTURE one 3D still life per product, used as a background; its screenshots follow as small pictures
+   COLOUR white or near-black page; each product brings its own studio colour; the games are always at night
+   TYPE Mona Sans, a little wide for names, regular for text
+   LAYOUT one page, 1,120px column, one chapter per product; on a phone the words go above the objects */
+:root{color-scheme:light dark;--bg:var(--c0);--ink:var(--c1);--soft:var(--c2);--line:var(--c3);--tone:var(--c4);--link:var(--c5);--r:10px;--g:24px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+.mail{--t:var(--c6)}.file{--t:var(--c7)}.flow{--t:var(--c8)}.game{--t:#0c1119}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bg);scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 "Mona Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;transition:background-color .35s,color .35s}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+h1,h2{font-weight:720;font-stretch:110%;line-height:1.04;letter-spacing:-.032em;text-wrap:balance}
+h3{font-weight:680;font-stretch:104%;letter-spacing:-.015em;line-height:1.2}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.wrap{width:min(1120px,100% - 2*var(--g));margin-inline:auto}
+
+header{position:sticky;top:0;z-index:20;background:var(--bg);background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(20px) saturate(1.5);-webkit-backdrop-filter:blur(20px) saturate(1.5)}
+header .wrap{display:flex;align-items:center;gap:8px;height:60px}
+.brand{display:inline-flex;align-items:center;min-height:44px;font-weight:760;font-stretch:112%;font-size:18px;letter-spacing:-.03em;text-decoration:none}
+nav{display:flex;margin-left:auto}
+nav a{font-size:14.5px;color:var(--soft);text-decoration:none;padding:12px 11px;white-space:nowrap}
+nav a:hover,nav a[aria-current]{color:var(--ink)}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:8px;z-index:50;background:var(--bg);padding:10px 14px}
+html:not(.js) .mode,html:not(.js) .open-menu,html:not(.js) .stop{display:none!important}
+.mode,.open-menu{width:44px;height:44px;display:grid;place-items:center;flex:none;margin-right:-12px}
+.mode svg{width:19px;height:19px}.open-menu{display:none}.open-menu svg{width:25px;height:25px}
+
+/* the first thing you see: words over the set */
+.hero{position:relative;isolation:isolate;overflow:hidden;margin-top:-60px;min-height:clamp(520px,42vw,680px);display:grid;align-items:center;background:var(--c9)}
+.art,.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.art{z-index:-2}
+.hero .wrap{padding-top:60px}
+.hero h1{font-size:clamp(40px,4.3vw,60px);max-width:8.2em}
+.hero p{margin-top:16px;font-size:20px;line-height:1.4;max-width:17.5em;color:var(--c10)}
+.hero ul{list-style:none;display:grid;grid-template-columns:repeat(3,98px);gap:18px 10px;margin:34px 0 0;padding:0}
+.hero li a{display:grid;justify-items:center;gap:6px;text-decoration:none;font-size:13px;line-height:1.2;text-align:center;font-weight:500}
+.hero li img{width:54px;height:54px;}
+
+/* one chapter per product */
+.app{padding-top:clamp(72px,8vw,120px)}
+.app+.app{margin-top:0}
+.cover{position:relative;isolation:isolate;overflow:hidden;border-radius:16px;aspect-ratio:2.24;display:grid;align-items:center;background:var(--t);color:#fff}
+.mail .cover{color:var(--c11)}
+.trio{display:contents}
+.cover::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--v,transparent) 20%,transparent 60%)}
+.game .cover{--v:rgb(4 6 10/.9)}
+.cover .say{width:min(33%,360px);margin-left:clamp(24px,4.4%,52px)}
+.cover .say img{width:60px;height:60px;margin-left:-4px}
+.cover h2{font-size:clamp(32px,4vw,48px);margin-top:14px}
+.cover p{margin-top:12px;font-size:18px;line-height:1.4}
+.cover small{display:block;margin-top:14px;font-size:15px;font-weight:600}
+@supports (animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
+.cover .art img{animation:drift linear both;animation-timeline:view();scale:1.07}
+@keyframes drift{from{translate:0 -3%}to{translate:0 3%}}
+}}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:44px 24px;margin-top:32px}
+.s2{grid-column:span 2}.s3{grid-column:span 3}.s4{grid-column:span 4}
+.pic{position:relative;display:block;width:100%;overflow:hidden;border-radius:var(--r);background:var(--t);cursor:zoom-in}
+.pic::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px var(--c12);pointer-events:none}
+/* Every picture is made to fill its frame exactly, so the page never crops one. */
+.pic img{display:block;width:100%;height:auto;transition:opacity .25s}
+.swap{opacity:0!important}
+@media(hover:hover){button.pic{transition:box-shadow .3s}button.pic:hover{box-shadow:0 10px 30px rgb(0 10 30/.16)}}
+.pic.ph{aspect-ratio:7/6;display:grid;place-items:center;padding:14px}
+.pic.ph picture{height:100%;width:auto;aspect-ratio:1440/3120;padding:4px;border-radius:17px;background:#08090c;box-shadow:0 10px 22px rgb(0 10 30/.24);overflow:hidden}
+.pic.ph img{width:100%;height:100%;border-radius:13px}
+figcaption{margin-top:14px}
+figcaption b{display:block;font-size:18px;font-weight:660;letter-spacing:-.012em;line-height:1.25}
+figcaption span{display:block;margin-top:3px;color:var(--soft);font-size:16px;line-height:1.4}
+.pic.film{cursor:default;background:#0b1019}
+.film video{width:100%;height:auto}
+.film-words{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.stop{flex:none;width:44px;height:44px;border-radius:50%;background:var(--tone);color:var(--ink);display:grid;place-items:center}
+.stop svg{width:16px;height:16px}
+.side{grid-column:span 2;display:grid;gap:22px;align-content:space-between}
+.side .s2{grid-column:auto}
+.side figcaption{margin-top:9px}.side figcaption b{font-size:16px}
+.list,.phones,.talk{grid-column:1/-1}
+.list{border-top:1px solid var(--line);padding-top:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px}
+.list h3{font-size:22px}
+.list dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 24px}
+.list dt{font-weight:620;font-size:16px}
+.list dd{color:var(--soft);font-size:15.5px;line-height:1.4}
+.phones{border-radius:var(--r);background:var(--t);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.5fr);gap:28px;align-items:center;padding:34px 36px;overflow:hidden}
+.phones h3{font-size:24px}.phones p{margin-top:10px;font-size:17px;line-height:1.45;color:var(--c13)}
+.phones .row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.phones .row.n3{grid-template-columns:repeat(3,minmax(0,170px));justify-content:end;gap:22px}
+.ph{cursor:zoom-in}
+button.ph:not(.pic){background:#08090c;padding:3%;border-radius:15% / 7%;box-shadow:0 12px 26px rgb(0 10 30/.24)}
+button.ph:not(.pic) img{width:100%;height:auto;border-radius:12.4% / 5.8%}
+.talk{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px}
+.talk>div{border-radius:var(--r);padding:30px 32px;background:var(--t)}
+.talk h3{font-size:15px;font-weight:600}
+.talk p{margin-top:12px;font-size:19px;line-height:1.42;color:var(--c14)}
+.talk .out{background:#6a4be0;color:#fff}.talk .out p{color:#fff;font-size:23px;line-height:1.3;font-weight:580;letter-spacing:-.012em}
+.need{margin-top:34px;color:var(--soft);font-size:14.5px}
+
+footer{margin-top:clamp(80px,9vw,130px);border-top:1px solid var(--line);font-size:14.5px;color:var(--soft)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:28px 0 40px}
+footer .brand{color:var(--ink)}
+
+dialog{border:0;padding:0;background:none;overflow:visible}
+dialog::backdrop{background:rgb(4 6 10/.9)}
+#big{max-width:94vw;max-height:94vh}
+#big img{max-width:min(1280px,92vw);max-height:80vh;width:auto;height:auto;margin:auto;border-radius:8px}
+#big p{color:#fff;text-align:center;margin-top:14px}
+#big button{position:fixed;top:14px;right:16px;width:48px;height:48px;background:#fff;color:#0b0d12;font-size:20px}
+#menu{width:100vw;max-width:none;height:100vh;height:100dvh;max-height:none;margin:0;background:var(--bg);color:var(--ink);padding:0 var(--g);overflow-y:auto}
+#menu form{display:flex;align-items:center;justify-content:space-between;height:60px}
+#menu form button{width:44px;height:44px;margin-right:-12px;font-size:19px}
+#menu ul{list-style:none;margin:8px 0 0;padding:0}
+#menu li a{display:flex;align-items:center;gap:16px;text-decoration:none;padding:12px 0;border-top:1px solid var(--line)}
+#menu li img{width:52px;height:52px;flex:none}
+#menu li span{font-size:15px;color:var(--soft);line-height:1.35}
+#menu li b{display:block;color:var(--ink);font-size:22px;font-weight:700;letter-spacing:-.02em}
+
+@media(max-width:920px){
+nav{display:none}.mode{margin-left:auto}.open-menu{display:grid}.mode{margin-right:0}
+.phones{grid-template-columns:minmax(0,1fr)}.phones .row.n3{justify-content:center}
+.list{grid-template-columns:minmax(0,1fr)}
+.cover{aspect-ratio:1.8}.cover .art img{object-position:100% 50%}
+}
+@media(max-width:700px){
+:root{--g:18px;--r:8px}
+body{font-size:16px}
+.hero{min-height:0;aspect-ratio:1/1.5;align-items:start}
+.hero .art img{object-position:50% 100%}
+.hero .wrap{padding-top:84px}
+.hero h1{font-size:10.6vw;max-width:none}
+.hero p{font-size:17px;margin-top:10px;max-width:19em}
+.hero ul{display:none}
+.app{padding-top:64px}
+.cover{aspect-ratio:1/1.4;border-radius:14px;align-items:start;margin:0 -8px}
+.cover .art img{object-position:50% 100%}
+.cover::before{background:linear-gradient(180deg,var(--v,transparent),transparent 55%)}
+.cover .say{width:auto;margin:24px 24px 0}
+.cover .say img{width:52px;height:52px}
+.cover h2{font-size:36px;margin-top:10px}.cover p{margin-top:8px;font-size:clamp(14px,4.2vw,17px);max-width:19em}.cover small{margin-top:8px}
+.grid{grid-template-columns:minmax(0,1fr);gap:34px;margin-top:28px}
+.s2,.s3,.s4,.side{grid-column:1}
+.side{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.side .s2{grid-column:auto}
+.list h3{font-size:22px}.list dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px}
+.phones{padding:26px 22px 28px;gap:22px}
+.talk{grid-template-columns:minmax(0,1fr);gap:12px}.talk>div{padding:24px 22px}.talk p{font-size:18px}.talk .out p{font-size:21px}
+footer .wrap{flex-direction:column;align-items:flex-start;gap:6px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+img.snug{transform:scale(.88)}
+
+picture{display:block}
+.missing{min-height:70vh;display:grid;align-content:center;gap:14px}
+.missing h1{font-size:clamp(38px,6vw,64px)}
+@media(min-width:701px) and (max-width:1000px){
+.hero{min-height:clamp(400px,52vw,540px)}.hero ul{display:none}.hero .art img{object-position:26% 50%}
+.hero h1{font-size:5.2vw}.hero p{font-size:18px;max-width:15.5em}
+.cover{aspect-ratio:2.24}.cover .art img{object-position:50% 50%}
+.cover .say{width:35%;margin-left:28px}.cover .say img{width:48px;height:48px}.cover h2{font-size:clamp(28px,3.8vw,38px);margin-top:8px}.cover p{font-size:16px;margin-top:8px}.cover small{margin-top:9px;font-size:14px}
+.grid{gap:34px 18px}figcaption b{font-size:17px}figcaption span{font-size:15.5px}
+.list dl{gap:16px 18px}
+}
+@media(max-height:500px) and (min-width:701px){.hero{min-height:420px}.hero ul{display:none}}
+dialog:focus{outline:0}
+@media(max-width:350px){.cover{aspect-ratio:1/1.66}.cover h2{font-size:30px}.hero{aspect-ratio:1/1.62}}
+/* A phone: one picture under another, so nothing is hidden off to the side. */
+@media(max-width:519px){
+.pic.ph{aspect-ratio:1/1.08}
+.phones .row,.phones .row.n3{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+.phones .ph:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 8px)}
+.game .trio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}
+.game .trio .s2{grid-column:auto}
+.game .trio .s2:nth-child(3){grid-column:1/-1}
+}
+/* An open foldable: between a phone and a tablet. */
+@media(min-width:520px) and (max-width:700px){
+.hero{aspect-ratio:1/1.42}.cover{aspect-ratio:1/1.2}
+.grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:34px 16px}
+.s3{grid-column:span 3}.s4,.side{grid-column:1/-1}.game .trio .s2{grid-column:span 2}
+}
+/* An upright tablet: the rows of three become two and one, so the pictures stay large enough to read. */
+@media(min-width:520px) and (max-width:1000px){
+.app:not(.game) .trio .s2{grid-column:span 3}
+.app:not(.game) .trio .s2:nth-child(3){grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:center}
+.app:not(.game) .trio .s2:nth-child(3) figcaption{margin:0;padding-left:10px}
+.app:not(.game) .trio .s2:nth-child(3) b{font-size:22px}
+.app:not(.game) .trio .s2:nth-child(3) span{font-size:17px}
+}
+@media(min-width:701px) and (max-width:1000px){
+.phones.p3{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+.phones.p3 .row.n3{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+}
+/* On a tablet the words of a game stay clear of the balls behind them. */
+@media(min-width:701px) and (max-width:1000px){
+.game .cover p{max-width:12.5em}#classic-jazz-ball h2{max-width:4.6em}
+.game .cover::before{background:linear-gradient(90deg,var(--v) 32%,transparent 66%)}
+}

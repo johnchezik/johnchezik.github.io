@@ -2,137 +2,378 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27;; style-src &#x27;self&#x27;; img-src &#x27;self&#x27; data:; font-src &#x27;self&#x27;; base-uri &#x27;none&#x27;; object-src &#x27;none&#x27;; form-action &#x27;none&#x27;"><meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="dark">
-<meta name="chezik-version" content="28.1">
-<meta name="theme-color" content="#111414">
-<meta name="description" content="Thoughtful apps and independent games for Mac and Android. Explore 8 projects and their real interfaces, presented in a quiet Blender studio.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chezik | Mac apps, Android apps and Mac games</title>
+<meta name="description" content="Explore Mailman and ClearFlow on Mac and Android, Fileshare for Mac and three Mac games. Watch a short film for each app and game.">
 <link rel="canonical" href="https://chezik.com/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#090b0f" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
-<meta property="og:title" content="chezik.com — Made for one more go.">
-<meta property="og:description" content="Thoughtful apps and independent games for Mac and Android. Explore 8 projects and their real interfaces, presented in a quiet Blender studio.">
-<meta property="og:url" content="https://chezik.com/">
 <meta property="og:site_name" content="chezik.com">
-<meta property="og:image" content="https://chezik.com/assets/after-hours/og.png?v=e16659cf53ad">
+<meta property="og:title" content="Chezik | Mac apps, Android apps and Mac games">
+<meta property="og:description" content="Explore Mailman and ClearFlow on Mac and Android, Fileshare for Mac and three Mac games. Watch a short film for each app and game.">
+<meta property="og:url" content="https://chezik.com/">
+<meta property="og:image" content="https://chezik.com/assets/share.jpg?v=0dc64ac639">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="chezik.com — Made for one more go.">
-<meta name="twitter:description" content="Thoughtful apps and independent games for Mac and Android. Explore 8 projects and their real interfaces, presented in a quiet Blender studio.">
-<meta name="twitter:image" content="https://chezik.com/assets/after-hours/og.png?v=e16659cf53ad">
-<title>chezik.com — Made for one more go.</title>
-<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=f30472dead69">
-<link rel="stylesheet" href="/assets/fonts/after-hours-fonts.css?v=79c8e877e541">
-<link rel="stylesheet" href="/gallery.css?v=a7337fd3f3ed">
-<script src="/gallery.js?v=d7ba2b492002" defer></script>
-</head>
-<body data-catalogue="/gallery-catalogue.json?v=505c8018a6f5">
-  <a class="skip" href="#collection">Skip to collection</a>
+<link rel="icon" href="/assets/icon.svg?v=5c34ca77b2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=9590af9625">
+<link rel="preload" href="/assets/fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/showcase.css?v=3dd71cf153">
+<script defer src="/showcase.js?v=99068a2792"></script>
+<script src="/theme.js?v=affae4b380" data-mac="/assets/video/mailman.webp?v=cfadea3eae" data-android="/assets/video/mailman-android.webp?v=e5dc41f9df"></script>
+</head><body>
+<a class="skip" href="#main">Skip to the presentation</a>
+<header id="top"><div class="frame bar">
+<a class="brand" href="#mailman" aria-label="chezik.com home">chezik.com</a>
+<nav class="switch" aria-label="Collections">
+<a href="#mailman" data-group="apps" aria-current="true">Mac</a><a href="#mailman-android" data-group="android">Android</a><a href="#corral" data-group="games">Games</a>
+</nav>
+<div class="utilities">
+<button id="tour" title="Play all eight films" aria-label="Play all eight films" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h11M2 11h8M2 17h5"/><path fill="currentColor" d="M14 10v11l8-5.5z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="4" y="4" rx="3" width="16" height="16"/></svg><span>Play all</span></button>
+<button id="mode" aria-label="Switch between light and dark" title="Switch between light and dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor" stroke="none"/></svg></button>
+</div>
+</div></header>
+<main id="main" class="frame">
+<h1 class="sr">Mac and Android apps. Three Mac games.</h1>
+<div id="showcase" aria-label="Product films" role="region" aria-roledescription="carousel">
+<div id="slides"><section class="stage mail ready" id="mailman" aria-label="Mailman for Mac" aria-roledescription="slide" data-group="apps" data-family="mailman" data-name="Mailman" data-device="Mac">
+<picture class="art"><source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="/assets/img/art-mailman-d-t600.webp?v=0f2c6e785e 600w, /assets/img/art-mailman-d-t1200.webp?v=71988a95ca 1200w" sizes="(max-width: 760px) calc(100vw - 20px), (max-width: 1170px) 96vw, 1440px" data-auto="(max-width: 760px) and (prefers-color-scheme: dark)" data-shape="(max-width: 760px)"><source media="(prefers-color-scheme: dark)" srcset="/assets/img/art-mailman-d-w1200.webp?v=a9b3754e76 1200w, /assets/img/art-mailman-d-w1920.webp?v=a23b50c95b 1920w, /assets/img/art-mailman-d-w2880.webp?v=54661c4e5e 2880w" sizes="(max-width: 760px) calc(100vw - 20px), (max-width: 1170px) 96vw, 1440px" data-auto="(prefers-color-scheme: dark)" data-shape=""><source media="(max-width: 760px)" srcset="/assets/img/art-mailman-l-t600.webp?v=59b3bd9389 600w, /assets/img/art-mailman-l-t1200.webp?v=0fcc88029a 1200w" sizes="(max-width: 760px) calc(100vw - 20px), (max-width: 1170px) 96vw, 1440px"><img src="/assets/img/art-mailman-l-w1920.webp?v=e99038ca4f" srcset="/assets/img/art-mailman-l-w1200.webp?v=f992be117d 1200w, /assets/img/art-mailman-l-w1920.webp?v=e99038ca4f 1920w, /assets/img/art-mailman-l-w2880.webp?v=9299bd2cda 2880w" sizes="(max-width: 760px) calc(100vw - 20px), (max-width: 1170px) 96vw, 1440px" width="1920" height="857" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
+<div class="copy">
+<img src="/assets/img/icon-Mailman.webp?v=7c083d9c3a" width="192" height="192" alt="">
+<h2>Mailman</h2>
+<p>All your Gmail accounts, with translation, templates and Google Drive built in.</p>
+<span>Mac</span>
+</div>
+<div class="media" role="group" aria-label="Mailman for Mac">
+<video muted playsinline disablepictureinpicture preload="none" width="1920" height="1080" data-poster-wide="/assets/video/mailman.webp?v=cfadea3eae" data-wide="/assets/video/mailman-1080.mp4?v=88e1c1312a" data-small="/assets/video/mailman-720.mp4?v=9332fa403b" data-len="36" aria-label="Mailman for Mac" aria-describedby="mailman-synopsis"></video>
+<span id="mailman-synopsis" hidden>All your accounts. One inbox. Right-click a message and choose Block Sender to block one address or everyone at that domain. Mailman translates an email from Spanish to English, uploads a PDF to Google Drive and previews the finished message on Lugano letterhead.</span>
+<div class="controls">
+<a class="more" aria-label="Learn more about Mailman for Mac" href="#mailman-story">Learn more</a>
+<button class="round toggle" aria-label="Play video" data-view="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 4.5q0-2.5 2.2-1.1L20 11q1.6 1 0 2L7.2 20.6Q5 22 5 19.5Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="3" width="5" height="18" rx="1.4"/><rect x="14" y="3" width="5" height="18" rx="1.4"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.6 8a8.6 8.6 0 1 1-1 7M4.2 3v5.5h5.5"/></svg></button>
+<time>0:00</time><input type="range" min="0" max="36" value="0" step=".05" aria-label="Video position"><time>0:36</time>
+<button class="round expand" aria-label="Full screen" title="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h5V4M15 4v5h5M20 15h-5v5M9 20v-5H4"/></svg></button>
+</div>
+<span class="msg" role="status"></span>
+</div>
+</section><section class="stage file" id="fileshare" aria-label="Fileshare for Mac" aria-roledescription="slide" data-group="apps" data-family="fileshare" data-name="Fileshare" data-device="Mac">
+<picture class="art"><source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="/assets/img/art-fileshare-d-t600.webp?v=bfda67166a 600w, /assets/img/art-fileshare-d-t1200.webp?v=d2cb9615e5 1200w" sizes="(max-width: 760px) calc(100vw - 20px), (max-width: 1170px) 96vw, 1440px" data-auto="(max-width: 760px) and (prefers-color-scheme: dark)" data-shape="(max-width: 760px)"><source media="(prefers-color-scheme: dark)" srcset="/assets/img/art-fileshare-d-w1200.webp?v=93e56d979a 1200w, /assets/img/art-fileshare-d-w1920.webp?v=f4571ceadb 1920w, /assets/img/art-fileshare-d-w2880.webp?v=2c7032d67f 2880w" sizes="(max-width: 760px) calc(100vw - 20px), (max-width: 1170px) 96vw, 1440px" data-auto="(prefers-color-scheme: dark)" data-shape=""><source media="(max-width: 760px)" srcset="/assets/img/art-fileshare-l-t600.webp?v=988ea8d3be 600w, /assets/img/art-fileshare-l-t1200.webp?v=8a8f43b11e 1200w" sizes="(max-width: 760px) calc(100vw - 20px), (max-width: 1170px) 96vw, 1440px"><img src="/assets/img/art-fileshare-l-w1920.webp?v=9c439e5168" srcset="/assets/img/art-fileshare-l-w1200.webp?v=27b3057567 1200w, /assets/img/art-fileshare-l-w1920.webp?v=9c439e5168 1920w, /assets/img/art-fileshare-l-w2880.webp?v=16d7e556b7 2880w" sizes="(max-width: 760px) calc(100vw - 20px), (max-width: 1170px) 96vw, 1440px" width="1920" height="857" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
+<div class="copy">
+<img src="/assets/img/icon-Fileshare.webp?v=2ae82c5aec" width="192" height="192" alt="">
+<h2>Fileshare</h2>
+<p>Find a word inside a scanned page, even when you’ve forgotten the file name.</p>
+<span>Mac</span>
+</div>
+<div class="media" role="group" aria-label="Fileshare for Mac">
+<video muted playsinline disablepictureinpicture preload="none" width="1920" height="1080" data-poster-wide="/assets/video/fileshare.webp?v=d8777378ec" data-wide="/assets/video/fileshare-1080.mp4?v=6078d145dd" data-small="/assets/video/fileshare-720.mp4?v=41c867d7f3" data-len="21" aria-label="Fileshare for Mac" aria-describedby="fileshare-synopsis"></video>
+<span id="fileshare-synopsis" hidden>A search for “deposit” in a lease brings the exact line into focus. Tags keep a set of related drawings together.</span>
+<div class="controls">
+<a class="more" aria-label="Learn more about Fileshare for Mac" href="#fileshare-story">Learn more</a>
+<button class="round toggle" aria-label="Play video" data-view="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 4.5q0-2.5 2.2-1.1L20 11q1.6 1 0 2L7.2 20.6Q5 22 5 19.5Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="3" width="5" height="18" rx="1.4"/><rect x="14" y="3" width="5" height="18" rx="1.4"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.6 8a8.6 8.6 0 1 1-1 7M4.2 3v5.5h5.5"/></svg></button>
+<time>0:00</time><input type="range" min="0" max="21" value="0" step=".05" aria-label="Video position"><time>0:21</time>
+<button class="round expand" aria-label="Full screen" title="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h5V4M15 4v5h5M20 15h-5v5M9 20v-5H4"/></svg></button>
+</div>
+<span class="msg" role="status"></span>
+</div>
+</section><section class="stage flow" id="clearflow" aria-label="ClearFlow for Mac" aria-roledescription="slide" data-group="apps" data-family="clearflow" data-name="ClearFlow" data-device="Mac">
+<picture class="art"><img src="/assets/video/clearflow-cover.webp?v=93768d3b31" width="1600" height="900" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture>
+<div class="copy">
+<img class="snug" src="/assets/img/icon-ClearFlow.webp?v=f753c4905a" width="192" height="192" alt="">
+<h2>ClearFlow</h2>
+<p>Dictate in almost any app. Get a professional rewrite right where you type. No copying or pasting.</p>
+<span>Mac</span>
+</div>
+<div class="media" role="group" aria-label="ClearFlow for Mac">
+<video muted playsinline disablepictureinpicture preload="none" width="1920" height="1080" data-poster-wide="/assets/video/clearflow.webp?v=5cfb394966" data-wide="/assets/video/clearflow-1080.mp4?v=0fdf11f172" data-small="/assets/video/clearflow-720.mp4?v=6be9cd4967" data-len="22" aria-label="ClearFlow for Mac" aria-describedby="clearflow-synopsis"></video>
+<span id="clearflow-synopsis" hidden>Click where you’d type in TextEdit, Gmail or WhatsApp. Hold Fn while you speak, then release it. Your polished text appears at the cursor. There’s no need to switch apps or copy and paste. You say “Um, Priya, can you look over the plans and let me know what you think?” ClearFlow writes “Priya, could you review the plans and share your feedback?”</span>
+<div class="controls">
+<a class="more" aria-label="Learn more about ClearFlow for Mac" href="#clearflow-story">Learn more</a>
+<button class="round toggle" aria-label="Play video" data-view="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 4.5q0-2.5 2.2-1.1L20 11q1.6 1 0 2L7.2 20.6Q5 22 5 19.5Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="3" width="5" height="18" rx="1.4"/><rect x="14" y="3" width="5" height="18" rx="1.4"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.6 8a8.6 8.6 0 1 1-1 7M4.2 3v5.5h5.5"/></svg></button>
+<time>0:00</time><input type="range" min="0" max="22" value="0" step=".05" aria-label="Video position"><time>0:22</time>
+<button class="round expand" aria-label="Full screen" title="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h5V4M15 4v5h5M20 15h-5v5M9 20v-5H4"/></svg></button>
+</div>
+<span class="msg" role="status"></span>
+</div>
+</section><section class="stage droid dmail" id="mailman-android" aria-label="Mailman for Android" aria-roledescription="slide" data-group="android" data-family="mailman" data-name="Mailman" data-device="Android">
+<picture class="art"><img src="/assets/video/mailman-android-cover.webp?v=c9ea7b7488" width="1600" height="900" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture>
+<div class="copy">
+<img class="android-icon" src="/assets/img/mark-mailman-android.svg?v=b1b3271c4c" width="192" height="192" alt="">
+<h2>Mailman</h2>
+<p>Search all your inboxes, choose a template and share files with Google Drive.</p>
+<span>Android</span>
+</div>
+<div class="media" role="group" aria-label="Mailman for Android">
+<video muted playsinline disablepictureinpicture preload="none" width="1920" height="1080" data-poster-wide="/assets/video/mailman-android.webp?v=e5dc41f9df" data-wide="/assets/video/mailman-android-1080.mp4?v=48ee409be1" data-small="/assets/video/mailman-android-720.mp4?v=2e8ed6ba2a" data-len="29.2" aria-label="Mailman for Android" aria-describedby="mailman-android-synopsis"></video>
+<span id="mailman-android-synopsis" hidden>All your accounts. One inbox. Open the three-dot menu and choose Block sender to block one address or everyone at that domain. A search for Maple Court finds a message with an attached drawing. A template gives the reply a heading. Google Drive offers a choice of who can open the links, and the final preview shows the letterhead and download button.</span>
+<div class="controls">
+<a class="more" aria-label="Learn more about Mailman for Android" href="#mailman-android-story">Learn more</a>
+<button class="round toggle" aria-label="Play video" data-view="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 4.5q0-2.5 2.2-1.1L20 11q1.6 1 0 2L7.2 20.6Q5 22 5 19.5Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="3" width="5" height="18" rx="1.4"/><rect x="14" y="3" width="5" height="18" rx="1.4"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.6 8a8.6 8.6 0 1 1-1 7M4.2 3v5.5h5.5"/></svg></button>
+<time>0:00</time><input type="range" min="0" max="29.2" value="0" step=".05" aria-label="Video position"><time>0:29</time>
+<button class="round expand" aria-label="Full screen" title="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h5V4M15 4v5h5M20 15h-5v5M9 20v-5H4"/></svg></button>
+</div>
+<span class="msg" role="status"></span>
+</div>
+</section><section class="stage droid dflow" id="clearflow-android" aria-label="ClearFlow for Android" aria-roledescription="slide" data-group="android" data-family="clearflow" data-name="ClearFlow" data-device="Android">
+<picture class="art"><img src="/assets/video/clearflow-android-cover.webp?v=9039e42718" width="1600" height="900" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture>
+<div class="copy">
+<img class="android-icon" src="/assets/img/mark-clearflow-android.svg?v=86dd39800a" width="192" height="192" alt="">
+<h2>ClearFlow</h2>
+<p>Dictate in almost any app. Get a professional rewrite right where you type. No copying or pasting.</p>
+<span>Android</span>
+</div>
+<div class="media" role="group" aria-label="ClearFlow for Android">
+<video muted playsinline disablepictureinpicture preload="none" width="1920" height="1080" data-poster-wide="/assets/video/clearflow-android.webp?v=292adc162a" data-wide="/assets/video/clearflow-android-1080.mp4?v=b759bedd10" data-small="/assets/video/clearflow-android-720.mp4?v=1c56c22f95" data-len="22" aria-label="ClearFlow for Android" aria-describedby="clearflow-android-synopsis"></video>
+<span id="clearflow-android-synopsis" hidden>Tap the message box in WhatsApp, Gmail or Mailman. Tap the floating microphone, speak, then tap Stop. Your polished message appears in that same box. There’s no need to switch apps or copy and paste. You say “Um, I can’t make Tuesday’s meeting. Can we do Thursday instead?” ClearFlow writes “I cannot attend Tuesday’s meeting. Could we reschedule for Thursday?”</span>
+<div class="controls">
+<a class="more" aria-label="Learn more about ClearFlow for Android" href="#clearflow-android-story">Learn more</a>
+<button class="round toggle" aria-label="Play video" data-view="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 4.5q0-2.5 2.2-1.1L20 11q1.6 1 0 2L7.2 20.6Q5 22 5 19.5Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="3" width="5" height="18" rx="1.4"/><rect x="14" y="3" width="5" height="18" rx="1.4"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.6 8a8.6 8.6 0 1 1-1 7M4.2 3v5.5h5.5"/></svg></button>
+<time>0:00</time><input type="range" min="0" max="22" value="0" step=".05" aria-label="Video position"><time>0:22</time>
+<button class="round expand" aria-label="Full screen" title="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h5V4M15 4v5h5M20 15h-5v5M9 20v-5H4"/></svg></button>
+</div>
+<span class="msg" role="status"></span>
+</div>
+</section><section class="stage jezz" id="corral" aria-label="Corral for Mac" aria-roledescription="slide" data-group="games" data-family="corral" data-name="Corral" data-device="Mac">
+<picture class="art"><source media="(max-width: 760px)" srcset="/assets/img/art-jezz-d-t600.webp?v=7a8317209c 600w, /assets/img/art-jezz-d-t1200.webp?v=44245fce35 1200w" sizes="(max-width: 760px) calc(100vw - 20px), (max-width: 1170px) 96vw, 1440px"><img src="/assets/img/art-jezz-d-w1920.webp?v=7c6b605ad0" srcset="/assets/img/art-jezz-d-w1200.webp?v=e9cdcdb9b7 1200w, /assets/img/art-jezz-d-w1920.webp?v=7c6b605ad0 1920w, /assets/img/art-jezz-d-w2880.webp?v=54a3abfa85 2880w" sizes="(max-width: 760px) calc(100vw - 20px), (max-width: 1170px) 96vw, 1440px" width="1920" height="857" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
+<div class="copy">
+<img src="/assets/img/icon-Corral.webp?v=c694d0f362" width="192" height="192" alt="">
+<h2>Corral</h2>
+<p>Build walls between bouncing balls. Capture 75% of the board to advance.</p>
+<span>Mac</span>
+</div>
+<div class="media" role="group" aria-label="Corral for Mac">
+<video muted playsinline disablepictureinpicture preload="none" width="1920" height="1080" data-poster-wide="/assets/video/corral.webp?v=8b4b9ca71c" data-wide="/assets/video/corral-1080.mp4?v=c19d851703" data-small="/assets/video/corral-720.mp4?v=e986e7d00b" data-len="19.5" aria-label="Corral for Mac" aria-describedby="corral-synopsis"></video>
+<span id="corral-synopsis" hidden>On level 24, walls divide a field of 25 bouncing balls into smaller regions. Time each wall so a ball cannot break it before it reaches the edge.</span>
+<div class="controls">
+<a class="more" aria-label="Learn more about Corral for Mac" href="#corral-story">Learn more</a>
+<button class="round toggle" aria-label="Play video" data-view="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 4.5q0-2.5 2.2-1.1L20 11q1.6 1 0 2L7.2 20.6Q5 22 5 19.5Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="3" width="5" height="18" rx="1.4"/><rect x="14" y="3" width="5" height="18" rx="1.4"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.6 8a8.6 8.6 0 1 1-1 7M4.2 3v5.5h5.5"/></svg></button>
+<time>0:00</time><input type="range" min="0" max="19.5" value="0" step=".05" aria-label="Video position"><time>0:19</time>
+<button class="round expand" aria-label="Full screen" title="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h5V4M15 4v5h5M20 15h-5v5M9 20v-5H4"/></svg></button>
+</div>
+<span class="msg" role="status"></span>
+</div>
+</section><section class="stage jazz" id="corral-classic" aria-label="Corral Classic for Mac" aria-roledescription="slide" data-group="games" data-family="corral-classic" data-name="Corral Classic" data-device="Mac">
+<picture class="art"><source media="(max-width: 760px)" srcset="/assets/img/art-jazz-d-t600.webp?v=d73f9bcdbe 600w, /assets/img/art-jazz-d-t1200.webp?v=b7a42d8d1c 1200w" sizes="(max-width: 760px) calc(100vw - 20px), (max-width: 1170px) 96vw, 1440px"><img src="/assets/img/art-jazz-d-w1920.webp?v=efc77a1182" srcset="/assets/img/art-jazz-d-w1200.webp?v=76529ebabd 1200w, /assets/img/art-jazz-d-w1920.webp?v=efc77a1182 1920w, /assets/img/art-jazz-d-w2880.webp?v=118dd67b50 2880w" sizes="(max-width: 760px) calc(100vw - 20px), (max-width: 1170px) 96vw, 1440px" width="1920" height="857" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
+<div class="copy">
+<img src="/assets/img/icon-Corral-Classic.webp?v=419b86b59c" width="192" height="192" alt="">
+<h2>Corral Classic</h2>
+<p>Catch a bonus, freeze time and find a way through 100 challenge rooms.</p>
+<span>Mac</span>
+</div>
+<div class="media" role="group" aria-label="Corral Classic for Mac">
+<video muted playsinline disablepictureinpicture preload="none" width="1920" height="1080" data-poster-wide="/assets/video/corral-classic.webp?v=3e5fd97326" data-wide="/assets/video/corral-classic-1080.mp4?v=63ba7afaf4" data-small="/assets/video/corral-classic-720.mp4?v=eeea822564" data-len="17.3" aria-label="Corral Classic for Mac" aria-describedby="corral-classic-synopsis"></video>
+<span id="corral-classic-synopsis" hidden>A round of Arcadium shows bonus balls, fast turns and a shrinking playfield. Corral Classic includes 23 game modes and 100 rooms.</span>
+<div class="controls">
+<a class="more" aria-label="Learn more about Corral Classic for Mac" href="#corral-classic-story">Learn more</a>
+<button class="round toggle" aria-label="Play video" data-view="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 4.5q0-2.5 2.2-1.1L20 11q1.6 1 0 2L7.2 20.6Q5 22 5 19.5Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="3" width="5" height="18" rx="1.4"/><rect x="14" y="3" width="5" height="18" rx="1.4"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.6 8a8.6 8.6 0 1 1-1 7M4.2 3v5.5h5.5"/></svg></button>
+<time>0:00</time><input type="range" min="0" max="17.3" value="0" step=".05" aria-label="Video position"><time>0:17</time>
+<button class="round expand" aria-label="Full screen" title="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h5V4M15 4v5h5M20 15h-5v5M9 20v-5H4"/></svg></button>
+</div>
+<span class="msg" role="status"></span>
+</div>
+</section><section class="stage nova" id="barrack-nova" aria-label="Barrack Nova for Mac" aria-roledescription="slide" data-group="games" data-family="barrack-nova" data-name="Barrack Nova" data-device="Mac">
+<picture class="art"><source media="(max-width: 760px)" srcset="/assets/img/art-barrack-d-t600.webp?v=b2b9e68ddf 600w, /assets/img/art-barrack-d-t1200.webp?v=6ef3e0a0af 1200w" sizes="(max-width: 760px) calc(100vw - 20px), (max-width: 1170px) 96vw, 1440px"><img src="/assets/img/art-barrack-d-w1920.webp?v=ecb0e71e96" srcset="/assets/img/art-barrack-d-w1200.webp?v=c7260d3a42 1200w, /assets/img/art-barrack-d-w1920.webp?v=ecb0e71e96 1920w, /assets/img/art-barrack-d-w2880.webp?v=d0c46f68ac 2880w" sizes="(max-width: 760px) calc(100vw - 20px), (max-width: 1170px) 96vw, 1440px" width="1920" height="857" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
+<div class="copy">
+<img src="/assets/img/icon-Barrack-Nova.webp?v=95251f11b0" width="192" height="192" alt="">
+<h2>Barrack Nova</h2>
+<p>Carve out space around eight kinds of moving balls across 60 stages.</p>
+<span>Mac</span>
+</div>
+<div class="media" role="group" aria-label="Barrack Nova for Mac">
+<video muted playsinline disablepictureinpicture preload="none" width="1920" height="1080" data-poster-wide="/assets/video/barrack-nova.webp?v=eb11bb517a" data-wide="/assets/video/barrack-nova-1080.mp4?v=7373c8278c" data-small="/assets/video/barrack-nova-720.mp4?v=048f3b0e87" data-len="20.1" aria-label="Barrack Nova for Mac" aria-describedby="barrack-nova-synopsis"></video>
+<span id="barrack-nova-synopsis" hidden>On stage 46, The Warden, moving barriers separate the large gold balls from the smaller ones. Capture the target area to clear the stage.</span>
+<div class="controls">
+<a class="more" aria-label="Learn more about Barrack Nova for Mac" href="#barrack-nova-story">Learn more</a>
+<button class="round toggle" aria-label="Play video" data-view="play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 4.5q0-2.5 2.2-1.1L20 11q1.6 1 0 2L7.2 20.6Q5 22 5 19.5Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="3" width="5" height="18" rx="1.4"/><rect x="14" y="3" width="5" height="18" rx="1.4"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.6 8a8.6 8.6 0 1 1-1 7M4.2 3v5.5h5.5"/></svg></button>
+<time>0:00</time><input type="range" min="0" max="20.1" value="0" step=".05" aria-label="Video position"><time>0:20</time>
+<button class="round expand" aria-label="Full screen" title="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h5V4M15 4v5h5M20 15h-5v5M9 20v-5H4"/></svg></button>
+</div>
+<span class="msg" role="status"></span>
+</div>
+</section></div>
+<div class="rail">
+<button class="round prev" id="prev" aria-label="Previous product"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+<nav id="dock" data-view="apps" aria-label="Products"><a href="#mailman" aria-label="Mailman for Mac" title="Mailman for Mac" data-group="apps"><img src="/assets/img/icon-Mailman.webp?v=7c083d9c3a" width="192" height="192" alt=""><span>Mailman <small>for Mac</small></span></a><a href="#fileshare" aria-label="Fileshare for Mac" title="Fileshare for Mac" data-group="apps"><img src="/assets/img/icon-Fileshare.webp?v=2ae82c5aec" width="192" height="192" alt=""><span>Fileshare <small>for Mac</small></span></a><a href="#clearflow" aria-label="ClearFlow for Mac" title="ClearFlow for Mac" data-group="apps"><img class="snug" src="/assets/img/icon-ClearFlow.webp?v=f753c4905a" width="192" height="192" alt=""><span>ClearFlow <small>for Mac</small></span></a><a href="#mailman-android" aria-label="Mailman for Android" title="Mailman for Android" data-group="android"><img class="android-icon" src="/assets/img/mark-mailman-android.svg?v=b1b3271c4c" width="192" height="192" alt=""><span>Mailman <small>for Android</small></span></a><a href="#clearflow-android" aria-label="ClearFlow for Android" title="ClearFlow for Android" data-group="android"><img class="android-icon" src="/assets/img/mark-clearflow-android.svg?v=86dd39800a" width="192" height="192" alt=""><span>ClearFlow <small>for Android</small></span></a><a href="#corral" aria-label="Corral" title="Corral" data-group="games"><img src="/assets/img/icon-Corral.webp?v=c694d0f362" width="192" height="192" alt=""><span>Corral</span></a><a href="#corral-classic" aria-label="Corral Classic" title="Corral Classic" data-group="games"><img src="/assets/img/icon-Corral-Classic.webp?v=419b86b59c" width="192" height="192" alt=""><span>Corral Classic</span></a><a href="#barrack-nova" aria-label="Barrack Nova" title="Barrack Nova" data-group="games"><img src="/assets/img/icon-Barrack-Nova.webp?v=95251f11b0" width="192" height="192" alt=""><span>Barrack Nova</span></a></nav>
+<button class="round next" id="next" aria-label="Next product"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+</div>
+<p class="private">I build these apps for my own use. They aren’t available to download.</p>
+</div>
+<div id="stories"><article class="story" id="mailman-story" aria-label="About Mailman for Mac" data-group="apps" hidden>
+<div class="story-title"><a class="back" href="#mailman"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Back to Mailman</a>
+<h2 tabindex="-1"><img src="/assets/img/icon-Mailman.webp?v=7c083d9c3a" width="192" height="192" alt="">Mailman</h2></div>
+<div class="gallery">
+<div class="overview">
+<span class="counter">Mailman for Mac</span>
+<div class="caption" aria-live="polite" aria-atomic="true"><div aria-hidden="false"><h3>Write on your own letterhead</h3><p>Pick the template, add a headline, and type.</p></div><div aria-hidden="true"><h3>Preview the finished email</h3><p>See your letterhead and a download button for each file.</p></div><div aria-hidden="true"><h3>Send big files with Google Drive</h3><p>Mailman uploads them and adds the link for you.</p></div><div aria-hidden="true"><h3>Choose who has access</h3><p>Share with your recipients or with anyone who has the link.</p></div><div aria-hidden="true"><h3>All your mail in one inbox</h3><p>Work and home together, or each by itself.</p></div><div aria-hidden="true"><h3>Every file you were sent</h3><p>PDFs, photos and documents from all your mail.</p></div><div aria-hidden="true"><h3>Search everything</h3><p>Then narrow it by date or attachment.</p></div><div aria-hidden="true"><h3>Catch up on a conversation</h3><p>Ask which messages still need a reply. This example shows a sample answer.</p></div><div aria-hidden="true"><h3>From email to calendar</h3><p>A date in a message becomes an entry.</p></div></div>
+<div class="pick">
+<button class="round prev" aria-label="Previous screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+<label class="chooser"><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><select aria-label="Choose a screenshot of Mailman"><option value="0" data-full="/assets/img/mm-template-compose-full.webp?v=a0f4e779e9" data-full-dark="/assets/img/mm-template-compose-d-full.webp?v=6d1243130d" data-thumb="/assets/img/mm-template-compose-820.webp?v=e46d2a9d77" data-dim="/assets/img/mm-template-compose-d-820.webp?v=ea90f1a501" data-label="Write on your own letterhead" data-kind="Mac" data-shot="mm-template-compose">1 of 9 · Write on your own letterhead</option><option value="1" data-full="/assets/img/mm-template-email-full.webp?v=fd49f3e908" data-full-dark="/assets/img/mm-template-email-d-full.webp?v=ec147b50eb" data-thumb="/assets/img/mm-template-email-820.webp?v=8d4432be64" data-dim="/assets/img/mm-template-email-d-820.webp?v=827d549fde" data-label="Preview the finished email" data-kind="Mac" data-shot="mm-template-email">2 of 9 · Preview the finished email</option><option value="2" data-full="/assets/img/mm-drive-upload-full.webp?v=72e64f655d" data-full-dark="/assets/img/mm-drive-upload-d-full.webp?v=f05308b816" data-thumb="/assets/img/mm-drive-upload-820.webp?v=3e794aaa34" data-dim="/assets/img/mm-drive-upload-d-820.webp?v=5756085f1c" data-label="Send big files with Google Drive" data-kind="Mac" data-shot="mm-drive-upload">3 of 9 · Send big files with Google Drive</option><option value="3" data-full="/assets/img/mm-drive-access-full.webp?v=0edda27ea0" data-full-dark="/assets/img/mm-drive-access-d-full.webp?v=3b582f9b45" data-thumb="/assets/img/mm-drive-access-820.webp?v=c106be1f5c" data-dim="/assets/img/mm-drive-access-d-820.webp?v=38c4859335" data-label="Choose who has access" data-kind="Mac" data-shot="mm-drive-access">4 of 9 · Choose who has access</option><option value="4" data-full="/assets/img/mm-all-full.webp?v=f2a5b5ed17" data-full-dark="/assets/img/mm-all-d-full.webp?v=61ef8082d0" data-thumb="/assets/img/mm-all-820.webp?v=1635c6bb3e" data-dim="/assets/img/mm-all-d-820.webp?v=0c908d9428" data-label="All your mail in one inbox" data-kind="Mac" data-shot="mm-all">5 of 9 · All your mail in one inbox</option><option value="5" data-full="/assets/img/mm-files-full.webp?v=ce9b0494be" data-full-dark="/assets/img/mm-files-d-full.webp?v=a6ab9b445c" data-thumb="/assets/img/mm-files-820.webp?v=f1e0298005" data-dim="/assets/img/mm-files-d-820.webp?v=6ccc412cf6" data-label="Every file you were sent" data-kind="Mac" data-shot="mm-files">6 of 9 · Every file you were sent</option><option value="6" data-full="/assets/img/mm-search-full.webp?v=e577b01c24" data-full-dark="/assets/img/mm-search-d-full.webp?v=d4fb4d646b" data-thumb="/assets/img/mm-search-820.webp?v=2bc17c1e07" data-dim="/assets/img/mm-search-d-820.webp?v=6ef398ea09" data-label="Search everything" data-kind="Mac" data-shot="mm-search">7 of 9 · Search everything</option><option value="7" data-full="/assets/img/mm-assistant-full.webp?v=07b9622cb5" data-full-dark="/assets/img/mm-assistant-d-full.webp?v=653ecb90e1" data-thumb="/assets/img/mm-assistant-820.webp?v=648f43a554" data-dim="/assets/img/mm-assistant-d-820.webp?v=c612c5da0b" data-label="Catch up on a conversation" data-kind="Mac" data-shot="mm-assistant">8 of 9 · Catch up on a conversation</option><option value="8" data-full="/assets/img/mm-calendar-full.webp?v=cbe02c757f" data-full-dark="/assets/img/mm-calendar-d-full.webp?v=e880b1e13c" data-thumb="/assets/img/mm-calendar-820.webp?v=5e156bdeb9" data-dim="/assets/img/mm-calendar-d-820.webp?v=f7c254681a" data-label="From email to calendar" data-kind="Mac" data-shot="mm-calendar">9 of 9 · From email to calendar</option></select></label>
+<button class="round next" aria-label="Next screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+</div>
+</div>
+<button class="shot" aria-label="View full screenshot"><img alt=""><span class="round"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6v12M6 12h12"/></svg></span></button>
+</div>
+<section class="info"><h3>Sending mail</h3><dl><div><dt>Template or plain</dt><dd>A letterhead, or just text.</dd></div><div><dt>Which account</dt><dd>Pick the address it comes from.</dd></div><div><dt>Attach a file</dt><dd>Up to 25 MB in one message.</dd></div><div><dt>Google Drive</dt><dd>Up to 20 files as links.</dd></div><div><dt>Preview</dt><dd>See the finished letter first.</dd></div><div><dt>Signature</dt><dd>A different one for each account.</dd></div><div><dt>Undo Send</dt><dd>Change your mind for 3, 5 or 10 seconds.</dd></div><div><dt>Forgot something?</dt><dd>It asks if a file seems to be missing.</dd></div><div><dt>Check my reply</dt><dd>A second look, if you want one.</dd></div></dl></section>
+<section class="info need"><h3>Requirements</h3><p>Mac with Apple silicon and macOS 27. Ask Mailman needs your own OpenAI key.</p></section>
+<section class="info"><h3>Availability</h3><p>I build these apps for my own use. They aren’t available to download.</p></section>
+<p class="sample">Names, messages and documents in these examples are fictional.</p>
+</article><article class="story" id="fileshare-story" aria-label="About Fileshare for Mac" data-group="apps" hidden>
+<div class="story-title"><a class="back" href="#fileshare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Back to Fileshare</a>
+<h2 tabindex="-1"><img src="/assets/img/icon-Fileshare.webp?v=2ae82c5aec" width="192" height="192" alt="">Fileshare</h2></div>
+<div class="gallery">
+<div class="overview">
+<span class="counter">Fileshare for Mac</span>
+<div class="caption" aria-live="polite" aria-atomic="true"><div aria-hidden="false"><h3>Search inside scans</h3><p>Jump straight to the matching line, even in a scanned document.</p></div><div aria-hidden="true"><h3>Group documents with tags</h3><p>Keep related files together without renaming them.</p></div><div aria-hidden="true"><h3>Browse by thumbnail</h3><p>Recognize a document from its first page.</p></div><div aria-hidden="true"><h3>Switch to a list</h3><p>Sort documents by date, size or tag.</p></div><div aria-hidden="true"><h3>Pick up where you left off</h3><p>Fileshare remembers the last page you read.</p></div></div>
+<div class="pick">
+<button class="round prev" aria-label="Previous screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+<label class="chooser"><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><select aria-label="Choose a screenshot of Fileshare"><option value="0" data-full="/assets/img/fs-reader-full.webp?v=595eee20c5" data-full-dark="/assets/img/fs-reader-d-full.webp?v=6b0e46a850" data-thumb="/assets/img/fs-reader-820.webp?v=086c3f8988" data-dim="/assets/img/fs-reader-d-820.webp?v=d01f2f3fde" data-label="Search inside scans" data-kind="Mac" data-shot="fs-reader">1 of 5 · Search inside scans</option><option value="1" data-full="/assets/img/fs-details-full.webp?v=b07f473ba4" data-full-dark="/assets/img/fs-details-d-full.webp?v=7ff0c353d3" data-thumb="/assets/img/fs-details-820.webp?v=93e580500b" data-dim="/assets/img/fs-details-d-820.webp?v=97f709ef70" data-label="Group documents with tags" data-kind="Mac" data-shot="fs-details">2 of 5 · Group documents with tags</option><option value="2" data-full="/assets/img/fs-grid-full.webp?v=0fbdba864a" data-full-dark="/assets/img/fs-grid-d-full.webp?v=a745f074bf" data-thumb="/assets/img/fs-grid-820.webp?v=73eb2c4d6a" data-dim="/assets/img/fs-grid-d-820.webp?v=d53fc4700a" data-label="Browse by thumbnail" data-kind="Mac" data-shot="fs-grid">3 of 5 · Browse by thumbnail</option><option value="3" data-full="/assets/img/fs-list-full.webp?v=8563508a1e" data-full-dark="/assets/img/fs-list-d-full.webp?v=9338c0199b" data-thumb="/assets/img/fs-list-820.webp?v=775a8c1eec" data-dim="/assets/img/fs-list-d-820.webp?v=7250b3c7e9" data-label="Switch to a list" data-kind="Mac" data-shot="fs-list">4 of 5 · Switch to a list</option><option value="4" data-full="/assets/img/fs-plan-full.webp?v=2fec8be51f" data-full-dark="/assets/img/fs-plan-d-full.webp?v=483cf6a360" data-thumb="/assets/img/fs-plan-820.webp?v=4320ebb25e" data-dim="/assets/img/fs-plan-d-820.webp?v=319362e5a9" data-label="Pick up where you left off" data-kind="Mac" data-shot="fs-plan">5 of 5 · Pick up where you left off</option></select></label>
+<button class="round next" aria-label="Next screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+</div>
+</div>
+<button class="shot" aria-label="View full screenshot"><img alt=""><span class="round"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6v12M6 12h12"/></svg></span></button>
+</div>
+<section class="info"><h3>Working with documents</h3><dl><div><dt>From your email</dt><dd>Collect PDF attachments from a mailbox.</dd></div><div><dt>Send from the library</dt><dd>Choose documents and press Email.</dd></div><div><dt>Ask a question</dt><dd>An optional assistant points to the page.</dd></div><div><dt>Better names</dt><dd>It suggests one. You decide.</dd></div><div><dt>One-file backup</dt><dd>The whole library in a single file.</dd></div><div><dt>Save a copy</dt><dd>The original stays where it is.</dd></div></dl></section>
+<section class="info need"><h3>Requirements</h3><p>Mac with Apple silicon and macOS 26.6. The assistant needs your own key.</p></section>
+<section class="info"><h3>Availability</h3><p>I build these apps for my own use. They aren’t available to download.</p></section>
+<p class="sample">Names, messages and documents in these examples are fictional.</p>
+</article><article class="story" id="clearflow-story" aria-label="About ClearFlow for Mac" data-group="apps" hidden>
+<div class="story-title"><a class="back" href="#clearflow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Back to ClearFlow</a>
+<h2 tabindex="-1"><img class="snug" src="/assets/img/icon-ClearFlow.webp?v=f753c4905a" width="192" height="192" alt="">ClearFlow</h2></div>
+<section class="writing">
+<h3>Speak naturally. Write professionally.</h3>
+<p>Click where you’d type in TextEdit, Gmail or WhatsApp. Hold Fn while you speak, then release it. Your polished text appears at the cursor. There’s no need to switch apps or copy and paste.</p>
+<div class="dictation">
+<blockquote><strong>You say</strong>“Um, Priya, can you look over the plans and let me know what you think?”</blockquote>
+<blockquote><strong>ClearFlow writes</strong>“Priya, could you review the plans and share your feedback?”</blockquote>
+</div>
+</section>
+<div class="gallery">
+<div class="overview">
+<span class="counter">ClearFlow for Mac</span>
+<div class="caption" aria-live="polite" aria-atomic="true"><div aria-hidden="false"><h3>Revisit a dictation</h3><p>ClearFlow writes directly in your app. Open History if you want to revisit your original words or the finished text.</p></div><div aria-hidden="true"><h3>Teach ClearFlow a name</h3><p>Add names to your dictionary once to get the spelling right.</p></div><div aria-hidden="true"><h3>Keep your voice private</h3><p>On Mac, your audio stays on your computer.</p></div></div>
+<div class="pick">
+<button class="round prev" aria-label="Previous screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+<label class="chooser"><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><select aria-label="Choose a screenshot of ClearFlow"><option value="0" data-full="/assets/img/cf-history-full.webp?v=41bc67e756" data-full-dark="/assets/img/cf-history-d-full.webp?v=b999345348" data-thumb="/assets/img/cf-history-820.webp?v=a1d546092b" data-dim="/assets/img/cf-history-d-820.webp?v=2312856580" data-label="Revisit a dictation" data-kind="Mac" data-shot="cf-history">1 of 3 · Revisit a dictation</option><option value="1" data-full="/assets/img/cf-dictionary-full.webp?v=f8d8307dfb" data-full-dark="/assets/img/cf-dictionary-d-full.webp?v=837fd2555e" data-thumb="/assets/img/cf-dictionary-820.webp?v=a87a43ba0f" data-dim="/assets/img/cf-dictionary-d-820.webp?v=a3db52f737" data-label="Teach ClearFlow a name" data-kind="Mac" data-shot="cf-dictionary">2 of 3 · Teach ClearFlow a name</option><option value="2" data-full="/assets/img/cf-settings-full.webp?v=6be3cb703b" data-full-dark="/assets/img/cf-settings-d-full.webp?v=60d58662c8" data-thumb="/assets/img/cf-settings-820.webp?v=56e54109f5" data-dim="/assets/img/cf-settings-d-820.webp?v=f27956fc81" data-label="Keep your voice private" data-kind="Mac" data-shot="cf-settings">3 of 3 · Keep your voice private</option></select></label>
+<button class="round next" aria-label="Next screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+</div>
+</div>
+<button class="shot" aria-label="View full screenshot"><img alt=""><span class="round"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6v12M6 12h12"/></svg></span></button>
+</div>
 
-  <div id="top"></div>
-  <header class="site-header page-width">
-    <a class="wordmark" href="#top" aria-label="chezik.com home">chezik<span>.com</span><b aria-hidden="true">✳</b></a>
-    <nav aria-label="Main navigation">
-      <a href="#collection">The collection <sup>8</sup></a>
-      <a href="#approach">A few words <span aria-hidden="true">↗</span></a>
-    </nav>
-  </header>
-  <main id="main">
-    <section class="hero hero-dark page-width" aria-labelledby="dark-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="small-line"></span> Independent software · Mac + Android</p>
-        <h1 id="dark-title">Made for<br><em>one more</em><br>go.</h1>
-        <p class="hero-deck">Everyday tools that make a little room.<br>A few games for one more go.</p>
-        <a class="primary-link" href="#collection">Explore the collection <span aria-hidden="true">↗</span></a>
-        <p class="hero-annotation"><span>07 / 8</span> In the spotlight — Bloomguard Nova</p>
-      </div>
-      <article class="dark-exhibit" id="spotlight" data-id="bloomguard" aria-label="In the spotlight: Bloomguard Nova"><figure class="hero-figure">
-        <div class="render-stage">
-          <img class="render-base" src="/assets/after-hours/hero.webp?v=0322a426e793" width="2000" height="1500" fetchpriority="high" alt="A graphite display on a dark studio plinth showing the complete Bloomguard Nova interface.">
-          <video class="screen-film" data-game-film src="/assets/video/bloomguard-preview.mp4?v=7789e43b2d16" data-src-mobile="/assets/video/bloomguard-phone.mp4?v=b069e441ce26" muted loop playsinline preload="none" aria-label="Bloomguard Nova automatic play demonstration, silent" tabindex="-1"></video>
-          <div class="frame-mark top-mark" aria-hidden="true">EXHIBIT 001<br>THE ARCADE COLLECTION</div>
-        </div>
-        <figcaption class="exhibit-caption">
-          <div><strong>Bloomguard Nova</strong><span>Grow a defence. Keep the garden yours.</span></div>
-          <div class="exhibit-actions">
-            <button id="motion-control" class="js-only" aria-pressed="false"><span aria-hidden="true">▶</span> Play film</button>
-            <button class="round-button" data-open="bloomguard" aria-label="Open Bloomguard Nova details and full-size film">↗</button>
-          </div>
-        </figcaption>
-        </figure><p class="media-note">Native gameplay · Automatic play demonstration · Silent</p><details class="project-fallback"><summary>About Bloomguard Nova</summary><p>Build a living defence with eight original garden guardians. Hold back seven kinds of pests through 24 gardens, balance your planting budget and find a line-up that lasts. Then see how long your garden survives in endless play.</p><ul><li>24 gardens and endless survival</li><li>Eight defenders and seven pest types</li><li>Three difficulty settings</li></ul><p>An original garden lane-defence game for Apple silicon Macs running macOS 14 or later.</p><p>Garden 18 · Standard · Planting and defending · Native gameplay · Automatic controls · Silent</p><a href="/assets/video/bloomguard.mp4?v=b1494b917de6">Watch Bloomguard Nova gameplay film</a></details>
-      </article>
-    </section>
+<section class="info need"><h3>Requirements</h3><p>Mac with Apple silicon, macOS 26 and 24 GB of memory.</p></section>
+<section class="info"><h3>Availability</h3><p>I build these apps for my own use. They aren’t available to download.</p></section>
+<p class="sample">Names, messages and documents in these examples are fictional.</p>
+</article><article class="story" id="mailman-android-story" aria-label="About Mailman for Android" data-group="android" hidden>
+<div class="story-title"><a class="back" href="#mailman-android"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Back to Mailman</a>
+<h2 tabindex="-1"><img class="android-icon" src="/assets/img/mark-mailman-android.svg?v=b1b3271c4c" width="192" height="192" alt="">Mailman</h2></div>
+<div class="gallery">
+<div class="overview">
+<span class="counter">Mailman for Android</span>
+<div class="caption" aria-live="polite" aria-atomic="true"><div aria-hidden="false"><h3>All inboxes together</h3><p>Read messages from your Gmail accounts in one place.</p></div><div aria-hidden="true"><h3>Read and reply</h3><p>Open the drawings or reply from the same screen.</p></div><div aria-hidden="true"><h3>Find a file by conversation</h3><p>Search across accounts and filter for attachments.</p></div><div aria-hidden="true"><h3>Write with a template</h3><p>Choose your letterhead and add a heading to the message.</p></div><div aria-hidden="true"><h3>Share files from your phone</h3><p>Pick the files, set who can open the links and add them to your draft.</p></div><div aria-hidden="true"><h3>See the finished email</h3><p>Review the heading, letterhead and download button before sending.</p></div></div>
+<div class="pick">
+<button class="round prev" aria-label="Previous screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+<label class="chooser"><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><select aria-label="Choose a screenshot of Mailman"><option value="0" data-full="/assets/img/ma-inbox-full.webp?v=d30a5f2772" data-full-dark="/assets/img/ma-inbox-d-full.webp?v=d5ec51cc8c" data-thumb="/assets/img/ma-inbox-640.webp?v=6716a10b4a" data-dim="/assets/img/ma-inbox-d-640.webp?v=0f9a557033" data-label="All inboxes together" data-kind="Android" data-shot="ma-inbox">1 of 6 · All inboxes together</option><option value="1" data-full="/assets/img/ma-reader-full.webp?v=b9a207fbef" data-full-dark="/assets/img/ma-reader-d-full.webp?v=54d53c3826" data-thumb="/assets/img/ma-reader-640.webp?v=74368e3bfa" data-dim="/assets/img/ma-reader-d-640.webp?v=5fa1572bb5" data-label="Read and reply" data-kind="Android" data-shot="ma-reader">2 of 6 · Read and reply</option><option value="2" data-full="/assets/img/ma-search-full.webp?v=74d2d703f4" data-full-dark="/assets/img/ma-search-d-full.webp?v=10573b8069" data-thumb="/assets/img/ma-search-640.webp?v=115357656c" data-dim="/assets/img/ma-search-d-640.webp?v=c600bcf42f" data-label="Find a file by conversation" data-kind="Android" data-shot="ma-search">3 of 6 · Find a file by conversation</option><option value="3" data-full="/assets/img/ma-template-compose-full.webp?v=d42fa97e18" data-full-dark="/assets/img/ma-template-compose-d-full.webp?v=e76d500946" data-thumb="/assets/img/ma-template-compose-640.webp?v=81989a8236" data-dim="/assets/img/ma-template-compose-d-640.webp?v=06043bb996" data-label="Write with a template" data-kind="Android" data-shot="ma-template-compose">4 of 6 · Write with a template</option><option value="4" data-full="/assets/img/ma-drive-upload-full.webp?v=89f45f5b1b" data-full-dark="/assets/img/ma-drive-upload-d-full.webp?v=b71cfa5fb5" data-thumb="/assets/img/ma-drive-upload-640.webp?v=df065fbb00" data-dim="/assets/img/ma-drive-upload-d-640.webp?v=f04256a01d" data-label="Share files from your phone" data-kind="Android" data-shot="ma-drive-upload">5 of 6 · Share files from your phone</option><option value="5" data-full="/assets/img/ma-template-preview-full.webp?v=9bc76bc151" data-full-dark="/assets/img/ma-template-preview-d-full.webp?v=2beeee7132" data-thumb="/assets/img/ma-template-preview-640.webp?v=c48397d247" data-dim="/assets/img/ma-template-preview-d-640.webp?v=d9e0829397" data-label="See the finished email" data-kind="Android" data-shot="ma-template-preview">6 of 6 · See the finished email</option></select></label>
+<button class="round next" aria-label="Next screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+</div>
+</div>
+<button class="shot" aria-label="View full screenshot"><img alt=""><span class="round"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6v12M6 12h12"/></svg></span></button>
+</div>
+<section class="info"><h3>Mailman on Android</h3><p>Read, search and answer mail from every account, with translation and one-tap unsubscribe.</p></section>
+<section class="info need"><h3>Requirements</h3><p>A phone running Android 16 or later.</p></section>
+<section class="info"><h3>Availability</h3><p>I build these apps for my own use. They aren’t available to download.</p></section>
+<p class="sample">Names, messages and documents in these examples are fictional.</p>
+</article><article class="story" id="clearflow-android-story" aria-label="About ClearFlow for Android" data-group="android" hidden>
+<div class="story-title"><a class="back" href="#clearflow-android"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Back to ClearFlow</a>
+<h2 tabindex="-1"><img class="android-icon" src="/assets/img/mark-clearflow-android.svg?v=86dd39800a" width="192" height="192" alt="">ClearFlow</h2></div>
+<section class="writing">
+<h3>Speak naturally. Write professionally.</h3>
+<p>Tap the message box in WhatsApp, Gmail or Mailman. Tap the floating microphone, speak, then tap Stop. Your polished message appears in that same box. There’s no need to switch apps or copy and paste.</p>
+<div class="dictation">
+<blockquote><strong>You say</strong>“Um, I can’t make Tuesday’s meeting. Can we do Thursday instead?”</blockquote>
+<blockquote><strong>ClearFlow writes</strong>“I cannot attend Tuesday’s meeting. Could we reschedule for Thursday?”</blockquote>
+</div>
+</section>
+<div class="gallery">
+<div class="overview">
+<span class="counter">ClearFlow for Android</span>
+<div class="caption" aria-live="polite" aria-atomic="true"><div aria-hidden="false"><h3>Dictate in your email</h3><p>The floating microphone appears beside your keyboard. Tap Stop to put the polished text directly into your draft. You decide when to send.</p></div><div aria-hidden="true"><h3>Ready to speak</h3><p>Check your microphone and speech recognition. ClearFlow needs an internet connection to rewrite your words.</p></div><div aria-hidden="true"><h3>Optional practice</h3><p>Try a sentence here if you like. For everyday writing, tap the text field in your usual app and dictate there.</p></div></div>
+<div class="pick">
+<button class="round prev" aria-label="Previous screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+<label class="chooser"><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><select aria-label="Choose a screenshot of ClearFlow"><option value="0" data-full="/assets/img/ca-dark-full.webp?v=522cc15194" data-full-dark="/assets/img/ca-dark-d-full.webp?v=fa5a7b70c1" data-thumb="/assets/img/ca-dark-640.webp?v=650f296a52" data-dim="/assets/img/ca-dark-d-640.webp?v=a512e6ff61" data-label="Dictate in your email" data-kind="Android" data-shot="ca-dark">1 of 3 · Dictate in your email</option><option value="1" data-full="/assets/img/ca-home-full.webp?v=10800695e8" data-full-dark="/assets/img/ca-home-d-full.webp?v=eb7bcba1b7" data-thumb="/assets/img/ca-home-640.webp?v=06a5a3e0cb" data-dim="/assets/img/ca-home-d-640.webp?v=b248a3f7da" data-label="Ready to speak" data-kind="Android" data-shot="ca-home">2 of 3 · Ready to speak</option><option value="2" data-full="/assets/img/ca-practice-full.webp?v=3971745d7f" data-full-dark="/assets/img/ca-practice-d-full.webp?v=6cef163383" data-thumb="/assets/img/ca-practice-640.webp?v=01f626ad37" data-dim="/assets/img/ca-practice-d-640.webp?v=40f84b7727" data-label="Optional practice" data-kind="Android" data-shot="ca-practice">3 of 3 · Optional practice</option></select></label>
+<button class="round next" aria-label="Next screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+</div>
+</div>
+<button class="shot" aria-label="View full screenshot"><img alt=""><span class="round"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6v12M6 12h12"/></svg></span></button>
+</div>
+<section class="info"><h3>Your privacy</h3><p>Your phone turns your speech into text, so your voice never leaves it. Only the text goes to a private Google Cloud service to be rewritten, and ClearFlow doesn’t store it there.</p></section>
+<section class="info need"><h3>Requirements</h3><p>A phone running Android 13 or later.</p></section>
+<section class="info"><h3>Availability</h3><p>I build these apps for my own use. They aren’t available to download.</p></section>
+<p class="sample">Names, messages and documents in these examples are fictional.</p>
+</article><article class="story" id="corral-story" aria-label="About Corral for Mac" data-group="games" hidden>
+<div class="story-title"><a class="back" href="#corral"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Back to Corral</a>
+<h2 tabindex="-1"><img src="/assets/img/icon-Corral.webp?v=c694d0f362" width="192" height="192" alt="">Corral</h2></div>
+<div class="gallery">
+<div class="overview">
+<span class="counter">Corral for Mac</span>
+<div class="caption" aria-live="polite" aria-atomic="true"><div aria-hidden="false"><h3>Level 12</h3><p></p></div><div aria-hidden="true"><h3>Level 7</h3><p></p></div></div>
+<div class="pick">
+<button class="round prev" aria-label="Previous screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+<label class="chooser"><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><select aria-label="Choose a screenshot of Corral"><option value="0" data-full="/assets/img/jezz-2-full.webp?v=43cda0fb36" data-full-dark="/assets/img/jezz-2-full.webp?v=43cda0fb36" data-thumb="/assets/img/jezz-2-820.webp?v=cfd3c5f316" data-dim="/assets/img/jezz-2-820.webp?v=cfd3c5f316" data-label="Level 12" data-kind="Mac" data-shot="jezz-2">1 of 2 · Level 12</option><option value="1" data-full="/assets/img/jezz-1-full.webp?v=b114bddbc7" data-full-dark="/assets/img/jezz-1-full.webp?v=b114bddbc7" data-thumb="/assets/img/jezz-1-820.webp?v=778483b725" data-dim="/assets/img/jezz-1-820.webp?v=778483b725" data-label="Level 7" data-kind="Mac" data-shot="jezz-1">2 of 2 · Level 7</option></select></label>
+<button class="round next" aria-label="Next screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+</div>
+</div>
+<button class="shot" aria-label="View full screenshot"><img alt=""><span class="round"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6v12M6 12h12"/></svg></span></button>
+</div>
+<section class="info"><h3>How to play</h3><dl><div><dt>Click</dt><dd>Build a wall.</dd></div><div><dt>Right-click</dt><dd>Turn the next one.</dd></div><div><dt>Don’t get hit</dt><dd>A ball on an unfinished wall costs a life.</dd></div><div><dt>Slow or Fast</dt><dd>Fast doubles the points.</dd></div><div><dt>It saves itself</dt><dd>Stop whenever you like.</dd></div><div><dt>Level 100?</dt><dd>Then it never ends.</dd></div></dl></section>
+<section class="info need"><h3>Requirements</h3><p>Any Mac with macOS 14. Inspired by JezzBall, the 1992 game by Dima Pavlovsky, published by Microsoft.</p></section>
+<section class="info"><h3>Availability</h3><p>I build these apps for my own use. They aren’t available to download.</p></section>
 
-    <section class="collection page-width" id="collection" aria-labelledby="collection-title"><span id="apps" class="anchor-alias"></span><span id="arcade" class="anchor-alias"></span>
-      <div class="section-head">
-        <div><p class="eyebrow">A collection of small obsessions</p><h2 id="collection-title">Find your next<br><em>little favourite.</em></h2></div>
-        <p>Games, useful tools and a few experiments.<br>Open a project. Take a closer look.</p>
-      </div>
-      <div class="collection-toolbar">
-        <div class="filters js-only" role="group" aria-label="Filter the collection"><button data-filter="all" aria-pressed="true">Everything <sup>8</sup></button><button data-filter="tools" aria-pressed="false">Mac apps <sup>3</sup></button><button data-filter="android" aria-pressed="false">Android <sup>3</sup></button><button data-filter="games" aria-pressed="false">Mac games <sup>2</sup></button></div>
-        <span id="collection-count" aria-live="polite">8 projects</span>
-      </div>
-      <div class="project-groups"><section class="project-group" data-category="tools" aria-labelledby="collection-tools-title">
-        <h3 class="eyebrow" id="collection-tools-title"><span class="small-line" aria-hidden="true"></span>Mac apps</h3>
-        <div class="project-grid"><article class="project-card project" data-id="promail" data-category="tools" id="promail">
-      <button class="project-media close-up" data-open="promail" aria-label="Open Mailman for Mac"><img loading="lazy" decoding="async" src="/assets/screens/mailman-mac-2.8.2-card.webp?v=747073b71d09" srcset="/assets/screens/mailman-mac-2.8.2-card-640.webp?v=c729273b303c 640w, /assets/screens/mailman-mac-2.8.2-card-960.webp?v=86defeba7c49 960w, /assets/screens/mailman-mac-2.8.2-card-1400.webp?v=2ce2ba31ad60 1400w, /assets/screens/mailman-mac-2.8.2-card.webp?v=747073b71d09 1600w" sizes="(max-width: 480px) calc(100vw - 84px), (max-width: 800px) calc(50vw - 76px), (max-width: 1100px) calc(33.3vw - 92px), min(412px, calc(33.3vw - 105px))" width="1600" height="1074" alt="Mailman for Mac in dark mode with the Ask Mailman panel open above a fictional email, a question typed and not yet asked."><span class="media-open" aria-hidden="true">↗</span></button>
-      <div class="project-title-row"><h4><button data-open="promail">Mailman for Mac</button></h4><span>Mac · 2.8.2</span></div>
-      <div class="card-note"><p>Your inbox, with AI help when you need it.</p></div>
+</article><article class="story" id="corral-classic-story" aria-label="About Corral Classic for Mac" data-group="games" hidden>
+<div class="story-title"><a class="back" href="#corral-classic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Back to Corral Classic</a>
+<h2 tabindex="-1"><img src="/assets/img/icon-Corral-Classic.webp?v=419b86b59c" width="192" height="192" alt="">Corral Classic</h2></div>
+<div class="gallery">
+<div class="overview">
+<span class="counter">Corral Classic for Mac</span>
+<div class="caption" aria-live="polite" aria-atomic="true"><div aria-hidden="false"><h3>Inferno</h3><p></p></div><div aria-hidden="true"><h3>Adventure</h3><p></p></div><div aria-hidden="true"><h3>Room 88, Molten Glass</h3><p>One of 100 rooms.</p></div><div aria-hidden="true"><h3>Light and dark modes</h3><p>Choose the board that suits your screen.</p></div><div aria-hidden="true"><h3>Pick a mode</h3><p>Each one tells you the rules first.</p></div></div>
+<div class="pick">
+<button class="round prev" aria-label="Previous screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+<label class="chooser"><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><select aria-label="Choose a screenshot of Corral Classic"><option value="0" data-full="/assets/img/jazz-inferno-full.webp?v=40096fe56d" data-full-dark="/assets/img/jazz-inferno-full.webp?v=40096fe56d" data-thumb="/assets/img/jazz-inferno-820.webp?v=72afc54cb3" data-dim="/assets/img/jazz-inferno-820.webp?v=72afc54cb3" data-label="Inferno" data-kind="Mac" data-shot="jazz-inferno">1 of 5 · Inferno</option><option value="1" data-full="/assets/img/jazz-adventure-full.webp?v=e1f52097eb" data-full-dark="/assets/img/jazz-adventure-full.webp?v=e1f52097eb" data-thumb="/assets/img/jazz-adventure-820.webp?v=ab52120cfa" data-dim="/assets/img/jazz-adventure-820.webp?v=ab52120cfa" data-label="Adventure" data-kind="Mac" data-shot="jazz-adventure">2 of 5 · Adventure</option><option value="2" data-full="/assets/img/jazz-room88-full.webp?v=829a9a1597" data-full-dark="/assets/img/jazz-room88-full.webp?v=829a9a1597" data-thumb="/assets/img/jazz-room88-820.webp?v=4cfb2e8c05" data-dim="/assets/img/jazz-room88-820.webp?v=4cfb2e8c05" data-label="Room 88, Molten Glass" data-kind="Mac" data-shot="jazz-room88">3 of 5 · Room 88, Molten Glass</option><option value="3" data-full="/assets/img/jazz-light-full.webp?v=14ea6cb2c5" data-full-dark="/assets/img/jazz-light-d-full.webp?v=b3f97ae789" data-thumb="/assets/img/jazz-light-820.webp?v=04b50c613f" data-dim="/assets/img/jazz-light-d-820.webp?v=ce3a03b3f0" data-label="Light and dark modes" data-kind="Mac" data-shot="jazz-light">4 of 5 · Light and dark modes</option><option value="4" data-full="/assets/img/jazz-modes-full.webp?v=e7699e1910" data-full-dark="/assets/img/jazz-modes-full.webp?v=e7699e1910" data-thumb="/assets/img/jazz-modes-820.webp?v=88d551a399" data-dim="/assets/img/jazz-modes-820.webp?v=88d551a399" data-label="Pick a mode" data-kind="Mac" data-shot="jazz-modes">5 of 5 · Pick a mode</option></select></label>
+<button class="round next" aria-label="Next screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+</div>
+</div>
+<button class="shot" aria-label="View full screenshot"><img alt=""><span class="round"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6v12M6 12h12"/></svg></span></button>
+</div>
+<section class="info"><h3>More ways to play</h3><dl><div><dt>Your own rules</dt><dd>Mix them, name the game, keep it.</dd></div><div><dt>Four players</dt><dd>Each with their own stars and records.</dd></div><div><dt>60 achievements</dt><dd>Earn one and it stays earned.</dd></div></dl></section>
+<section class="info need"><h3>Requirements</h3><p>Mac with Apple silicon and macOS 27.</p></section>
+<section class="info"><h3>Availability</h3><p>I build these apps for my own use. They aren’t available to download.</p></section>
 
-      <p class="film-status" role="status"></p><details class="project-fallback"><summary>About Mailman for Mac</summary><p>Bring Gmail and Google Workspace into a native Mac inbox. Find conversations and attachments, translate received mail, turn an email into a Calendar entry and keep your writing close at hand. When you want a second look, Ask Mailman can summarize a conversation, help shape a reply or check your draft before you send it.</p><ul><li>Individual and combined inboxes, with date and attachment search filters</li><li>Optional AI summaries, questions, reply drafting and draft checks</li><li>Translation, Calendar entries from email, one-click Unsubscribe and Google Drive sharing</li></ul><p>For Apple silicon Macs running macOS 27 or later. Optional AI uses your own OpenAI API account and sends selected conversation text only when requested. Review suggestions and send replies yourself. Offline reading uses downloaded mail. Translation uses Google Translate when you ask for it, or Apple translation on your Mac.</p></details></article><article class="project-card project" data-id="fileshare" data-category="tools" id="fileshare">
-      <button class="project-media close-up" data-open="fileshare" aria-label="Open Fileshare"><img loading="lazy" decoding="async" src="/assets/screens/fileshare-6.24-card.webp?v=c1dd87fe4a56" srcset="/assets/screens/fileshare-6.24-card-640.webp?v=dc78e567e73c 640w, /assets/screens/fileshare-6.24-card-960.webp?v=de68fb9f3620 960w, /assets/screens/fileshare-6.24-card-1400.webp?v=654f78cb9103 1400w, /assets/screens/fileshare-6.24-card.webp?v=c1dd87fe4a56 1600w" sizes="(max-width: 480px) calc(100vw - 84px), (max-width: 800px) calc(50vw - 76px), (max-width: 1100px) calc(33.3vw - 92px), min(412px, calc(33.3vw - 105px))" width="1600" height="1074" alt="Fileshare in dark mode with a fictional Studio Agreement open and the searched word “cancellation” highlighted on the page."><span class="media-open" aria-hidden="true">↗</span></button>
-      <div class="project-title-row"><h4><button data-open="fileshare">Fileshare</button></h4><span>Mac · 6.24</span></div>
-      <div class="card-note"><p>Find the words inside your documents.</p></div>
+</article><article class="story" id="barrack-nova-story" aria-label="About Barrack Nova for Mac" data-group="games" hidden>
+<div class="story-title"><a class="back" href="#barrack-nova"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Back to Barrack Nova</a>
+<h2 tabindex="-1"><img src="/assets/img/icon-Barrack-Nova.webp?v=95251f11b0" width="192" height="192" alt="">Barrack Nova</h2></div>
+<div class="gallery">
+<div class="overview">
+<span class="counter">Barrack Nova for Mac</span>
+<div class="caption" aria-live="polite" aria-atomic="true"><div aria-hidden="false"><h3>Glass Harbor</h3><p></p></div><div aria-hidden="true"><h3>Amber Foundry</h3><p></p></div><div aria-hidden="true"><h3>Violet Archive</h3><p>Stages 21 to 30.</p></div><div aria-hidden="true"><h3>Polar Array</h3><p>Stages 31 to 40.</p></div><div aria-hidden="true"><h3>Solar Citadel</h3><p>Stages 51 to 60.</p></div></div>
+<div class="pick">
+<button class="round prev" aria-label="Previous screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+<label class="chooser"><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><select aria-label="Choose a screenshot of Barrack Nova"><option value="0" data-full="/assets/img/nova-1-full.webp?v=a765b96e6c" data-full-dark="/assets/img/nova-1-full.webp?v=a765b96e6c" data-thumb="/assets/img/nova-1-820.webp?v=29084786c2" data-dim="/assets/img/nova-1-820.webp?v=29084786c2" data-label="Glass Harbor" data-kind="Mac" data-shot="nova-1">1 of 5 · Glass Harbor</option><option value="1" data-full="/assets/img/nova-2-full.webp?v=7940626a3d" data-full-dark="/assets/img/nova-2-full.webp?v=7940626a3d" data-thumb="/assets/img/nova-2-820.webp?v=108837e63d" data-dim="/assets/img/nova-2-820.webp?v=108837e63d" data-label="Amber Foundry" data-kind="Mac" data-shot="nova-2">2 of 5 · Amber Foundry</option><option value="2" data-full="/assets/img/nova-3-full.webp?v=3844c6295f" data-full-dark="/assets/img/nova-3-full.webp?v=3844c6295f" data-thumb="/assets/img/nova-3-820.webp?v=f4fd3f595c" data-dim="/assets/img/nova-3-820.webp?v=f4fd3f595c" data-label="Violet Archive" data-kind="Mac" data-shot="nova-3">3 of 5 · Violet Archive</option><option value="3" data-full="/assets/img/nova-4-full.webp?v=ccdc534c28" data-full-dark="/assets/img/nova-4-full.webp?v=ccdc534c28" data-thumb="/assets/img/nova-4-820.webp?v=7bc5f7d788" data-dim="/assets/img/nova-4-820.webp?v=7bc5f7d788" data-label="Polar Array" data-kind="Mac" data-shot="nova-4">4 of 5 · Polar Array</option><option value="4" data-full="/assets/img/nova-6-full.webp?v=aa92296942" data-full-dark="/assets/img/nova-6-full.webp?v=aa92296942" data-thumb="/assets/img/nova-6-820.webp?v=f42401a69c" data-dim="/assets/img/nova-6-820.webp?v=f42401a69c" data-label="Solar Citadel" data-kind="Mac" data-shot="nova-6">5 of 5 · Solar Citadel</option></select></label>
+<button class="round next" aria-label="Next screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+</div>
+</div>
+<button class="shot" aria-label="View full screenshot"><img alt=""><span class="round"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6v12M6 12h12"/></svg></span></button>
+</div>
+<section class="info"><h3>On the board</h3><dl><div><dt>Pearl</dt><dd>Bounces. That’s all.</dd></div><div><dt>Sentry</dt><dd>Turns toward you.</dd></div><div><dt>Ooze</dt><dd>Splits into three.</dd></div><div><dt>Crystal</dt><dd>Takes three hits for you.</dd></div><div><dt>Amber</dt><dd>Trap it to freeze the rest.</dd></div><div><dt>Reactor</dt><dd>Trap it to clear the room.</dd></div><div><dt>Comet</dt><dd>Suddenly very fast.</dd></div><div><dt>Warden</dt><dd>Big and slow.</dd></div><div><dt>And then</dt><dd>Finish all 60 and keep going.</dd></div></dl></section>
+<section class="info need"><h3>Requirements</h3><p>Any Mac with macOS 14. A tribute to Barrack by Ambrosia Software, 1996.</p></section>
+<section class="info"><h3>Availability</h3><p>I build these apps for my own use. They aren’t available to download.</p></section>
 
-      <p class="film-status" role="status"></p><details class="project-fallback"><summary>About Fileshare</summary><p>Bring PDFs, scans and email attachments into one searchable Mac library. Find words inside your documents, keep related files together, and return to your reading position. Ask an optional document assistant about the details, or save a library archive with your PDFs and their information together.</p><ul><li>Search document titles and contents</li><li>Read, tag and organize PDFs, scans and email attachments</li><li>Saved reading positions and complete library archives</li></ul><p>Current release: 6.24. Requires Apple silicon and macOS 26.6 or later. The optional assistant requires your own supported API connection. Current interface shown with a fictional sample document.</p></details></article><article class="project-card project" data-id="clearflow" data-category="tools" id="clearflow">
-      <button class="project-media close-up" data-open="clearflow" aria-label="Open ClearFlow for Mac"><img loading="lazy" decoding="async" src="/assets/screens/clearflow-mac-1.9.0-card.webp?v=522dc8735a68" srcset="/assets/screens/clearflow-mac-1.9.0-card-640.webp?v=37b0f1f5fc7f 640w, /assets/screens/clearflow-mac-1.9.0-card-960.webp?v=aff030fa4bc6 960w, /assets/screens/clearflow-mac-1.9.0-card-1400.webp?v=33cf2949ba2e 1400w, /assets/screens/clearflow-mac-1.9.0-card.webp?v=522dc8735a68 1600w" sizes="(max-width: 480px) calc(100vw - 84px), (max-width: 800px) calc(50vw - 76px), (max-width: 1100px) calc(33.3vw - 92px), min(412px, calc(33.3vw - 105px))" width="1600" height="1074" alt="ClearFlow for Mac in dark mode: Dictation History with a tidy sample sentence and, under it, the original words as spoken, “um” and “uh” included."><span class="media-open" aria-hidden="true">↗</span></button>
-      <div class="project-title-row"><h4><button data-open="clearflow">ClearFlow for Mac</button></h4><span>Mac · 1.9.0</span></div>
-      <div class="card-note"><p>Your voice, ready to write.</p></div>
-
-      <p class="film-status" role="status"></p><details class="project-fallback"><summary>About ClearFlow for Mac</summary><p>Hold a key, speak naturally and let go to place your words in supported Mac apps. ClearFlow transcribes and tidies your dictation on your Mac. Keep useful phrases in your dictionary, revisit the original words in History, and remember corrections you choose. Optional private backup helps carry your dictionary and settings to a new Mac.</p><ul><li>Hold-to-talk or hands-free dictation, with on-device writing cleanup</li><li>Personal dictionary, reusable snippets and explicitly remembered corrections</li><li>Original-word history and optional Google Drive backup and restore</li></ul><p>For Apple silicon Macs running macOS 26 or later, with Microphone and Accessibility permission. Dictation and writing run locally; optional Drive backup can include saved history only if selected. Initial speech assets and the optional Gemma 4 model need internet. Gemma needs about 15 GB storage and at least 24 GB memory (32 GB recommended).</p></details></article></div>
-      </section><section class="project-group" data-category="android" aria-labelledby="collection-android-title">
-        <h3 class="eyebrow" id="collection-android-title"><span class="small-line" aria-hidden="true"></span>Android apps</h3>
-        <div class="project-grid"><article class="project-card project" data-id="mailman-android" data-category="android" id="mailman-android">
-      <button class="project-media" data-open="mailman-android" aria-label="Open Mailman for Android"><img loading="lazy" decoding="async" src="/assets/screens/mailman-android-0.4.17.webp?v=7485028ec72b" srcset="/assets/screens/mailman-android-0.4.17-640.webp?v=77d828aecff4 640w, /assets/screens/mailman-android-0.4.17-960.webp?v=c35f78ddaeeb 960w, /assets/screens/mailman-android-0.4.17-1400.webp?v=ffb7b645f6a8 1400w, /assets/screens/mailman-android-0.4.17.webp?v=7485028ec72b 1440w" sizes="205px" width="1440" height="3120" alt="Mailman’s native Android All Inboxes view with fictional studio correspondence, sample account labels, an example PDF attachment and the Compose button."><span class="media-open" aria-hidden="true">↗</span></button>
-      <div class="project-title-row"><h4><button data-open="mailman-android">Mailman for Android</button></h4><span>Android · 0.4.17</span></div>
-      <div class="card-note"><p>A little more order, wherever you go.</p></div>
-
-      <p class="film-status" role="status"></p><details class="project-fallback"><summary>About Mailman for Android</summary><p>Keep Gmail and Google Workspace close at hand. Search across accounts, narrow results by sender, subject or attachments, and pick up saved drafts on your phone. Templates and signatures keep writing familiar, while an optional on-device AI check can remind you about a missing attachment before you send.</p><ul><li>Individual and combined inboxes, with search and downloaded offline mail</li><li>Rich messages, reusable templates, signatures and saved drafts</li><li>Attachments, Google Drive sharing and on-device translation to English</li></ul><p>For Android 16 or later. Offline reading and search use downloaded mail and files. The AI attachment check needs a supported on-device model; setup and translation models need Wi-Fi. Sending, syncing and Drive actions need an internet connection.</p></details></article><article class="project-card project" data-id="clearflow-android" data-category="android" id="clearflow-android">
-      <button class="project-media" data-open="clearflow-android" aria-label="Open ClearFlow for Android"><img loading="lazy" decoding="async" src="/assets/screens/clearflow-android-0.2.0.webp?v=86267b3b78dc" srcset="/assets/screens/clearflow-android-0.2.0-640.webp?v=b1b5203cbd45 640w, /assets/screens/clearflow-android-0.2.0-960.webp?v=5f7b2ea159fe 960w, /assets/screens/clearflow-android-0.2.0-1400.webp?v=52ef6a43369d 1400w, /assets/screens/clearflow-android-0.2.0.webp?v=86267b3b78dc 1440w" sizes="205px" width="1440" height="3120" alt="ClearFlow for Android native practice screen with fictional sample writing and the floating microphone beside the on-screen keyboard."><span class="media-open" aria-hidden="true">↗</span></button>
-      <div class="project-title-row"><h4><button data-open="clearflow-android">ClearFlow for Android</button></h4><span>Android · 0.2.0</span></div>
-      <div class="card-note"><p>Speak naturally. Keep your keyboard.</p></div>
-
-      <p class="film-status" role="status"></p><details class="project-fallback"><summary>About ClearFlow for Android</summary><p>Add a floating microphone beside Gboard and turn spoken thoughts into clearer writing. Tap to speak, tap Stop, and let ClearFlow tidy your words before placing them at the cursor in supported text fields. Speech is recognized on your phone, with AI writing cleanup handled by a Google-hosted service. Your Mac can stay switched off.</p><ul><li>Tap-to-talk dictation alongside your existing Gboard keyboard</li><li>On-device speech recognition with online AI writing cleanup</li><li>Automatic insertion at the cursor, without pressing Send</li></ul><p>A private project for Android 13 or later, currently using US English. Requires compatible on-device speech, microphone and typing access, and access to the privately configured writing service. Dictated text is sent to that service for cleanup, which requires internet.</p></details></article><article class="project-card project" data-id="j-list" data-category="android" id="j-list">
-      <button class="project-media" data-open="j-list" aria-label="Open J list"><img loading="lazy" decoding="async" src="/assets/screens/j-list.png?v=24f49d663e9c" width="1848" height="2448" alt="J list actual Android interface with Pantry and Shopping side by side, showing sample groceries."><span class="media-open" aria-hidden="true">↗</span></button>
-      <div class="project-title-row"><h4><button data-open="j-list">J list</button></h4><span>Earlier project</span></div>
-      <div class="card-note"><p>An earlier pantry-and-shopping-list project.</p></div>
-
-      <p class="film-status" role="status"></p><details class="project-fallback"><summary>About J list</summary><p>Keep the things you buy regularly in Pantry, then add what you need to Shopping with a tap. Set an optional quantity, check off purchases and undo a tap when you need to. On a wide foldable screen, both lists sit side by side.</p><ul><li>Reusable pantry with one-tap shopping additions</li><li>Optional quantities and Undo for purchases</li><li>Works offline; adapts to folded and open screens</li></ul><p>An earlier Android project, retained in the collection. Its current editable source and release version have not been verified.</p></details></article></div>
-      </section><section class="project-group" data-category="games" aria-labelledby="collection-games-title">
-        <h3 class="eyebrow" id="collection-games-title"><span class="small-line" aria-hidden="true"></span>Mac games</h3>
-        <div class="project-grid"><article class="project-card project" data-id="bloomguard" data-category="games" id="bloomguard">
-      <button class="project-media" data-open="bloomguard" aria-label="Open Bloomguard Nova and watch its film"><img loading="lazy" decoding="async" src="/assets/screens/bloomguard.webp?v=1568c9dae4b1" srcset="/assets/screens/bloomguard-640.webp?v=a8a9b947e875 640w, /assets/screens/bloomguard-960.webp?v=d37ac85c0ffb 960w, /assets/screens/bloomguard-1400.webp?v=8790effc746b 1400w, /assets/screens/bloomguard.webp?v=1568c9dae4b1 3080w" sizes="(max-width: 480px) calc(100vw - 84px), (max-width: 800px) calc(50vw - 76px), (max-width: 1100px) calc(50vw - 98px), min(658px, calc(50vw - 118px))" width="3080" height="1900" alt="Bloomguard Nova 1.0.0 native Mac gameplay with the complete game interface and controls."><video class="card-film" data-game-film data-project="bloomguard" src="/assets/video/bloomguard-preview.mp4?v=7789e43b2d16" data-src-mobile="/assets/video/bloomguard-phone.mp4?v=b069e441ce26" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><span class="film-label">▶ FILM</span><span class="media-open" aria-hidden="true">↗</span></button>
-      <div class="project-title-row"><h4><button data-open="bloomguard">Bloomguard Nova</button></h4><span>Mac · 1.0.0</span></div>
-      <div class="card-note"><p>Grow a defence. Keep the garden yours.</p><button class="card-film-control js-only" data-preview="bloomguard" title="Garden 18 · Standard · Planting and defending · Native gameplay · Automatic controls · Silent" aria-label="Play Bloomguard Nova preview" aria-pressed="false">▶ Play preview</button></div>
-      <p class="inline-footage" hidden>Garden 18 · Standard · Planting and defending · Native gameplay · Automatic controls · Silent</p>
-      <p class="film-status" role="status"></p><details class="project-fallback"><summary>About Bloomguard Nova</summary><p>Build a living defence with eight original garden guardians. Hold back seven kinds of pests through 24 gardens, balance your planting budget and find a line-up that lasts. Then see how long your garden survives in endless play.</p><ul><li>24 gardens and endless survival</li><li>Eight defenders and seven pest types</li><li>Three difficulty settings</li></ul><p>An original garden lane-defence game for Apple silicon Macs running macOS 14 or later.</p><p>Garden 18 · Standard · Planting and defending · Native gameplay · Automatic controls · Silent</p><a href="/assets/video/bloomguard.mp4?v=b1494b917de6">Watch Bloomguard Nova gameplay film</a></details></article><article class="project-card project" data-id="bubble" data-category="games" id="bubble">
-      <button class="project-media" data-open="bubble" aria-label="Open Bubble Nova and watch its film"><img loading="lazy" decoding="async" src="/assets/screens/bubble.webp?v=6bf19b118271" srcset="/assets/screens/bubble-640.webp?v=b7ab893fa495 640w, /assets/screens/bubble-960.webp?v=99b8a4984456 960w, /assets/screens/bubble-1400.webp?v=8e8e0377d295 1400w, /assets/screens/bubble.webp?v=6bf19b118271 2880w" sizes="(max-width: 480px) calc(100vw - 84px), (max-width: 800px) calc(50vw - 76px), (max-width: 1100px) calc(50vw - 98px), min(658px, calc(50vw - 118px))" width="2880" height="1840" alt="Bubble Nova 1.0.0 native Mac gameplay with the complete game interface and controls."><video class="card-film" data-game-film data-project="bubble" src="/assets/video/bubble-preview.mp4?v=883d12a1f020" data-src-mobile="/assets/video/bubble-phone.mp4?v=7ac0a6e27019" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video><span class="film-label">▶ FILM</span><span class="media-open" aria-hidden="true">↗</span></button>
-      <div class="project-title-row"><h4><button data-open="bubble">Bubble Nova</button></h4><span>Mac · 1.0.0</span></div>
-      <div class="card-note"><p>Blow bubbles. Pop chains. Follow Lumi.</p><button class="card-film-control js-only" data-preview="bubble" title="Level 5 · Petal Bridges · Arcade · Captures, chains and victory · Native gameplay · Automatic controls · Silent" aria-label="Play Bubble Nova preview" aria-pressed="false">▶ Play preview</button></div>
-      <p class="inline-footage" hidden>Level 5 · Petal Bridges · Arcade · Captures, chains and victory · Native gameplay · Automatic controls · Silent</p>
-      <p class="film-status" role="status"></p><details class="project-fallback"><summary>About Bubble Nova</summary><p>Meet Lumi, a bubble-blowing axolotl. Trap creatures, pop chain reactions and bounce through fifty original stages across five worlds. Lightning, frost and wind open new ways through every encounter.</p><ul><li>50 stages across five worlds</li><li>Four difficulties and three-star challenges</li><li>Bubble chains, special powers and wind gusts</li></ul><p>For Apple silicon Macs running macOS 14 or later. Original characters, artwork and stages.</p><p>Level 5 · Petal Bridges · Arcade · Captures, chains and victory · Native gameplay · Automatic controls · Silent</p><a href="/assets/video/bubble.mp4?v=05340528083b">Watch Bubble Nova gameplay film</a></details></article></div>
-      </section></div>
-    </section>
-    <section class="approach page-width" id="approach" aria-labelledby="approach-title"><span id="about" class="anchor-alias"></span>
-      <p class="eyebrow">A few words</p>
-      <h2 id="approach-title">Serious about<br><em>the small things.</em></h2>
-      <div class="approach-body"><p>A good game makes you want another go. A useful tool gives you a little time back.</p><p>This collection brings both together: independent Mac games, everyday apps and ideas still taking shape. Explore the real interfaces, watch the games in motion, and see what catches your eye.</p><a class="text-link" href="#collection">Back to the collection <span aria-hidden="true">↑</span></a></div>
-    </section>
-  </main>
-  <footer class="page-width"><a class="wordmark" href="#top">chezik<span>.com</span><b aria-hidden="true">✳</b></a><p>Made with curiosity.<br>For the pleasure of using it.</p><a href="#top" aria-label="Back to top">Back to top ↑</a></footer>
-  <dialog id="project-dialog" aria-labelledby="dialog-title">
-    <div class="dialog-bar"><span class="dialog-position"></span><div><button id="previous-project" aria-label="Previous project">←</button><button id="next-project" aria-label="Next project">→</button><button id="close-dialog" aria-label="Close project">Close ×</button></div></div>
-    <div class="dialog-content"></div>
-  </dialog>
-</body>
-</html>
+</article></div>
+<div class="sr" id="announce" aria-live="polite"></div>
+</main>
+<dialog id="zoom" aria-label="Enlarged screenshot">
+<button class="round close" aria-label="Close screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+<img alt="">
+<div><button class="round prev" aria-label="Previous screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+<span aria-live="polite"></span><button class="round next" aria-label="Next screenshot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div></dialog>
+<noscript><p>Enable JavaScript to watch the films, or open a clip directly.</p><a href="/assets/video/mailman-720.mp4?v=9332fa403b">Mailman for Mac</a><a href="/assets/video/fileshare-720.mp4?v=41c867d7f3">Fileshare for Mac</a><a href="/assets/video/clearflow-720.mp4?v=6be9cd4967">ClearFlow for Mac</a><a href="/assets/video/mailman-android-720.mp4?v=2e8ed6ba2a">Mailman for Android</a><a href="/assets/video/clearflow-android-720.mp4?v=1c56c22f95">ClearFlow for Android</a><a href="/assets/video/corral-720.mp4?v=e986e7d00b">Corral for Mac</a><a href="/assets/video/corral-classic-720.mp4?v=eeea822564">Corral Classic for Mac</a><a href="/assets/video/barrack-nova-720.mp4?v=048f3b0e87">Barrack Nova for Mac</a></noscript>
+</body></html>
