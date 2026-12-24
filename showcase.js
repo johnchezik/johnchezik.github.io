@@ -395,16 +395,6 @@
   }
   const step=delta=>select(active.i+delta);
   swipe($('#slides'),step);swipe($('img',zoom),turn);
-  // A card in the overview opens that product's film, in the visitor's own edition when there are two.
-  for(const card of all('#everything .tile'))card.onclick=e=>{
-    if(!plain(e))return;
-    e.preventDefault();
-    const family=filmSet.filter(f=>f.family===card.dataset.family);
-    const f=(androidDevice&&family.find(item=>item.group==='android'))||family[0];
-    // After select(): rendering a film keeps the current scroll position, which would stop the scroll.
-    select(f.i);
-    scrollTo({top:0,behavior:still.matches?'auto':'smooth'});
-  };
   $('#prev').onclick=()=>step(-1);
   $('#next').onclick=()=>step(1);
   for(const t of tabs)t.onclick=e=>{
